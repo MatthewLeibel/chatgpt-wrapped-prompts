@@ -1,0 +1,312 @@
+{
+ "en": [
+  {
+   "n": 1,
+   "name": "The classic",
+   "about": "Eight short cards about your year.",
+   "prompt": "Look back at my 2026 with you. Use everything you remember about me and every chat you can still see. Write my ChatGPT Wrapped as eight short cards, each with a headline and at most 25 words:\n\n1. The title of my year\n2. The five things I asked about most, in order\n3. The question or project I kept coming back to\n4. Something I got better at\n5. The strangest thing I asked\n6. How I talk to you, honestly\n7. My year in three words\n8. One thing to try in 2027\n\nUse real details from our chats. Do not make up numbers, you cannot count our chats. If you do not know something, leave that card out."
+  },
+  {
+   "n": 2,
+   "name": "The poster",
+   "about": "Twelve numbers from 0 to 5, and we draw your year as a bowl of ramen.",
+   "prompt": "Look back at our chats in 2026 and at everything you remember about me. How much did I ask you for each of these? Give every line a number from 0 (never) to 5 (all the time). If you cannot tell, write 0. Do not guess and do not leave a line out.\n\nTrips and plans: \nTables: \nEmails and messages: \nStudy and quizzes: \nGames and pages: \nCode: \nWriting: \nIdeas and posts: \nPictures: \nLists and how-to: \nWorkouts: \nRecipes: \n\nWhen I ask most (morning, afternoon, evening or night): \nA nickname for me, three words at most, friendly: \n\nAnswer with this list only, filled in, with the words in front exactly as they are."
+  },
+  {
+   "n": 3,
+   "name": "The slide show",
+   "about": "For the family, on the big screen.",
+   "prompt": "Make a slide show about my 2026 with you. Use everything you remember about me and every chat you can still see. Write it as an outline of eight slides, each in exactly this form:\n\nSlide 1: a short headline\n- a point of at most ten words\n- a second point\n- a third point\nSpeaker notes: one or two sentences to say out loud\n\nThe eight slides: my year in one line, what I asked about most, the project of the year, the best moment, the biggest mistake, what I learned, three words that fit, what comes in 2027. Use real details from our chats and no made-up numbers."
+  },
+  {
+   "n": 4,
+   "name": "The web page",
+   "about": "Big cards to tap through, like the ones from your music app.",
+   "prompt": "Build my ChatGPT Wrapped 2026 as one web page. Use everything you remember about me and every chat you can still see. Eight full-screen cards, one after the other: a tap, a swipe or an arrow key brings the next one. Huge type, a strong colour for each card, a small animation when it appears, and a bar on top that shows how far I am. Use real details from our chats and no made-up numbers. Put everything into one HTML file, with no libraries and no links to other files, and give me the whole code in one block."
+  },
+  {
+   "n": 5,
+   "name": "The film poster",
+   "about": "Your year was a film. This is what hangs in the cinema.",
+   "prompt": "My 2026 with you was a film. Paint its poster as one upright picture. Use everything you remember about me and every chat you can still see. Choose the genre, the title and the scene from what I worked on, what I worried about and what made me laugh. Write only the title on it. Do not draw my face. Then tell me in five short lines which details of my year are hidden in the picture."
+  },
+  {
+   "n": 6,
+   "name": "The award show",
+   "about": "Eight prizes. You win all of them.",
+   "prompt": "Hold an award show for my 2026 with you. Use everything you remember about me and every chat you can still see. Give out eight awards. Each has a name you made up, a winner and one sentence from the jury. The winners are real: a chat, a question, a habit or a plan of mine. One award is for the most stubborn problem, one for the worst idea, one for the best comeback. End with the speech I would give, in at most 60 words. Do not make up numbers."
+  },
+  {
+   "n": 7,
+   "name": "The roast",
+   "about": "Ten jokes. It has seen everything.",
+   "prompt": "Roast my 2026. Use everything you remember about me and every chat you can still see. Be specific: my habits, my half-finished plans, the things I asked you five times. Ten jokes of at most two sentences each. Funny, not cruel, and nothing about my body, my health, my family or my money. End with one thing you honestly admire."
+  },
+  {
+   "n": 8,
+   "name": "Your type",
+   "about": "In 2025 there were The Producer, The Navigator and The Tinkerer. You are none of them.",
+   "prompt": "In 2025 ChatGPT's own year in review told people which type they are, like The Producer, The Navigator or The Tinkerer. Which type was I in 2026? Use everything you remember about me and every chat you can still see. Invent a type that fits only me: its name, a motto, three habits of mine that prove it, my superpower, my weak spot, and the type I work best with. Use real details from our chats."
+  },
+  {
+   "n": 9,
+   "name": "The one for your boss",
+   "about": "Your year in review, before somebody asks for it.",
+   "prompt": "Help me write my year in review for work. First list what you remember helping me with at work in 2026: what I finished, what it was good for and what I learned. Then ask me, one question at a time, for the names and numbers you are missing. When you have them, write one page: a short summary, five results with numbers, what I want to do better, and my goals for 2027. Plain words, no bragging, nothing invented."
+  },
+  {
+   "n": 10,
+   "name": "Your 2027",
+   "about": "Small steps, on real days.",
+   "prompt": "Look at my 2026 with you and plan my 2027. Use everything you remember about me and every chat you can still see. Choose three goals that follow from what I really worked on or kept putting off. For each goal give me one small step a week for the first ten weeks of the year. Put all of it into one table with the columns Date, What and How long, with real dates in 2027 and at most 45 minutes for a step."
+  }
+ ],
+ "de": [
+  {
+   "n": 1,
+   "name": "Der Klassiker",
+   "about": "Acht kurze Karten über dein Jahr.",
+   "prompt": "Schau mit mir auf mein 2026 mit dir zurück. Nutze alles, was du über mich weißt, und jeden Chat, den du noch sehen kannst. Schreib mein ChatGPT Wrapped als acht kurze Karten, jede mit einer Überschrift und höchstens 25 Wörtern:\n\n1. Der Titel meines Jahres\n2. Die fünf Dinge, nach denen ich am meisten gefragt habe, der Reihe nach\n3. Die Frage oder das Projekt, auf das ich immer wieder zurückkam\n4. Etwas, worin ich besser geworden bin\n5. Das Seltsamste, was ich gefragt habe\n6. Wie ich mit dir rede, ganz ehrlich\n7. Mein Jahr in drei Wörtern\n8. Etwas, das ich 2027 ausprobieren sollte\n\nNimm echte Details aus unseren Chats. Erfinde keine Zahlen, du kannst unsere Chats nicht zählen. Wenn du etwas nicht weißt, lass die Karte weg."
+  },
+  {
+   "n": 2,
+   "name": "Das Poster",
+   "about": "Zwölf Zahlen von 0 bis 5, und wir zeichnen dein Jahr als Schüssel Ramen.",
+   "prompt": "Schau auf unsere Chats im Jahr 2026 zurück und auf alles, was du über mich weißt. Wie oft habe ich dich um diese Dinge gebeten? Gib jeder Zeile eine Zahl von 0 (nie) bis 5 (ständig). Wenn du es nicht sagen kannst, schreib 0. Rate nicht und lass keine Zeile weg.\n\nReisen und Pläne: \nTabellen: \nE-Mails und Nachrichten: \nLernen und Quiz: \nSpiele und Webseiten: \nCode: \nTexte: \nIdeen und Posts: \nBilder: \nListen und Anleitungen: \nTraining: \nRezepte: \n\nWann ich am meisten frage (morgens, mittags, abends oder nachts): \nEin Spitzname für mich, höchstens drei Wörter, freundlich: \n\nAntworte nur mit dieser Liste, ausgefüllt, und lass die Wörter davor genau so stehen."
+  },
+  {
+   "n": 3,
+   "name": "Die Diashow",
+   "about": "Für die Familie, auf dem großen Bildschirm.",
+   "prompt": "Mach eine Diashow über mein 2026 mit dir. Nutze alles, was du über mich weißt, und jeden Chat, den du noch sehen kannst. Schreib sie als Gliederung mit acht Folien, jede genau in dieser Form:\n\nFolie 1: eine kurze Überschrift\n- ein Punkt mit höchstens zehn Wörtern\n- ein zweiter Punkt\n- ein dritter Punkt\nSprechernotizen: ein oder zwei Sätze zum Erzählen\n\nDie acht Folien: mein Jahr in einer Zeile, wonach ich am meisten gefragt habe, das Projekt des Jahres, der beste Moment, der größte Fehler, was ich gelernt habe, drei Wörter, die passen, was 2027 kommt. Nimm echte Details aus unseren Chats und keine erfundenen Zahlen."
+  },
+  {
+   "n": 4,
+   "name": "Die Webseite",
+   "about": "Große Karten zum Durchtippen, wie die aus deiner Musik-App.",
+   "prompt": "Bau mein ChatGPT Wrapped 2026 als eine einzige Webseite. Nutze alles, was du über mich weißt, und jeden Chat, den du noch sehen kannst. Acht Karten in voller Bildschirmgröße, eine nach der anderen: Ein Tipp, ein Wisch oder eine Pfeiltaste holt die nächste. Riesige Schrift, eine kräftige Farbe für jede Karte, eine kleine Animation, wenn sie erscheint, und oben ein Balken, der zeigt, wie weit ich bin. Nimm echte Details aus unseren Chats und keine erfundenen Zahlen. Pack alles in eine HTML-Datei, ohne Bibliotheken und ohne Links zu anderen Dateien, und gib mir den ganzen Code in einem Block."
+  },
+  {
+   "n": 5,
+   "name": "Das Filmplakat",
+   "about": "Dein Jahr war ein Film. Das hier hängt im Kino.",
+   "prompt": "Mein 2026 mit dir war ein Film. Mal sein Plakat als ein Bild im Hochformat. Nutze alles, was du über mich weißt, und jeden Chat, den du noch sehen kannst. Such Genre, Titel und Szene danach aus, woran ich gearbeitet habe, was mir Sorgen gemacht hat und worüber ich gelacht habe. Schreib nur den Titel darauf. Zeichne nicht mein Gesicht. Sag mir dann in fünf kurzen Zeilen, welche Details aus meinem Jahr im Bild versteckt sind."
+  },
+  {
+   "n": 6,
+   "name": "Die Preisverleihung",
+   "about": "Acht Preise. Du gewinnst sie alle.",
+   "prompt": "Veranstalte eine Preisverleihung für mein 2026 mit dir. Nutze alles, was du über mich weißt, und jeden Chat, den du noch sehen kannst. Vergib acht Preise. Jeder hat einen Namen, den du dir ausdenkst, einen Gewinner und einen Satz der Jury. Die Gewinner sind echt: ein Chat, eine Frage, eine Gewohnheit oder ein Plan von mir. Ein Preis geht an das hartnäckigste Problem, einer an die schlechteste Idee, einer an das beste Comeback. Zum Schluss kommt die Rede, die ich halten würde, mit höchstens 60 Wörtern. Erfinde keine Zahlen."
+  },
+  {
+   "n": 7,
+   "name": "Der Roast",
+   "about": "Zehn Witze. Deine KI hat alles gesehen.",
+   "prompt": "Roaste mein 2026. Nutze alles, was du über mich weißt, und jeden Chat, den du noch sehen kannst. Sei konkret: meine Gewohnheiten, meine halb fertigen Pläne, die Dinge, die ich dich fünfmal gefragt habe. Zehn Witze mit höchstens zwei Sätzen. Lustig, nicht gemein, und nichts über meinen Körper, meine Gesundheit, meine Familie oder mein Geld. Zum Schluss eine Sache, die du ehrlich bewunderst."
+  },
+  {
+   "n": 8,
+   "name": "Dein Typ",
+   "about": "2025 gab es The Producer, The Navigator und The Tinkerer. Du bist keiner davon.",
+   "prompt": "2025 hat der Jahresrückblick von ChatGPT den Leuten gesagt, welcher Typ sie sind, zum Beispiel The Producer, The Navigator oder The Tinkerer. Welcher Typ war ich 2026? Nutze alles, was du über mich weißt, und jeden Chat, den du noch sehen kannst. Erfinde einen Typ, der nur zu mir passt: seinen Namen, ein Motto, drei Gewohnheiten von mir, die ihn beweisen, meine Superkraft, meine Schwachstelle und den Typ, mit dem ich am besten arbeite. Nimm echte Details aus unseren Chats."
+  },
+  {
+   "n": 9,
+   "name": "Der für die Chefetage",
+   "about": "Dein Jahr im Job, bevor jemand danach fragt.",
+   "prompt": "Hilf mir, meinen Jahresrückblick für die Arbeit zu schreiben. Zähl zuerst auf, wobei du mir 2026 bei der Arbeit geholfen hast: was ich fertig gemacht habe, wozu es gut war und was ich gelernt habe. Frag mich dann, eine Frage nach der anderen, nach den Namen und Zahlen, die dir fehlen. Wenn du sie hast, schreib eine Seite: eine kurze Zusammenfassung, fünf Ergebnisse mit Zahlen, was ich besser machen will, und meine Ziele für 2027. Einfache Worte, keine Angeberei, nichts Erfundenes."
+  },
+  {
+   "n": 10,
+   "name": "Dein 2027",
+   "about": "Kleine Schritte, an echten Tagen.",
+   "prompt": "Schau dir mein 2026 mit dir an und plane mein 2027. Nutze alles, was du über mich weißt, und jeden Chat, den du noch sehen kannst. Wähl drei Ziele, die zu dem passen, woran ich wirklich gearbeitet habe oder was ich immer wieder aufgeschoben habe. Gib mir für jedes Ziel einen kleinen Schritt pro Woche für die ersten zehn Wochen des Jahres. Schreib alles in eine Tabelle mit den Spalten Datum, Was und Wie lange, mit echten Tagen im Jahr 2027 und höchstens 45 Minuten pro Schritt."
+  }
+ ],
+ "es": [
+  {
+   "n": 1,
+   "name": "El clásico",
+   "about": "Ocho tarjetas cortas sobre tu año.",
+   "prompt": "Repasa mi 2026 contigo. Usa todo lo que recuerdes de mí y todos los chats que todavía puedas ver. Escribe mi ChatGPT Wrapped en ocho tarjetas cortas, cada una con un título y 25 palabras como máximo:\n\n1. El título de mi año\n2. Las cinco cosas sobre las que más pregunté, en orden\n3. La pregunta o el proyecto al que volví una y otra vez\n4. Algo en lo que mejoré\n5. Lo más raro que pregunté\n6. Cómo te hablo, con sinceridad\n7. Mi año en tres palabras\n8. Algo que debería probar en 2027\n\nUsa detalles reales de nuestros chats. No inventes números, no puedes contar nuestros chats. Si no sabes algo, deja fuera esa tarjeta."
+  },
+  {
+   "n": 2,
+   "name": "El póster",
+   "about": "Doce números del 0 al 5, y dibujamos tu año como un tazón de ramen.",
+   "prompt": "Repasa nuestros chats de 2026 y todo lo que recuerdas de mí. ¿Cuánto te pedí cada una de estas cosas? Pon en cada línea un número de 0 (nunca) a 5 (todo el tiempo). Si no lo sabes, escribe 0. No adivines y no te saltes ninguna línea.\n\nViajes y planes: \nTablas: \nCorreos y mensajes: \nEstudio y tests: \nJuegos y páginas: \nCódigo: \nTextos: \nIdeas y posts: \nImágenes: \nListas y guías: \nEjercicio: \nRecetas: \n\nCuándo pregunto más (mañana, mediodía, tarde o noche): \nUn apodo para mí, tres palabras como mucho, amable: \n\nResponde solo con esta lista, rellenada, y deja las palabras de delante exactamente como están."
+  },
+  {
+   "n": 3,
+   "name": "La presentación",
+   "about": "Para la familia, en la pantalla grande.",
+   "prompt": "Haz una presentación sobre mi 2026 contigo. Usa todo lo que recuerdes de mí y todos los chats que todavía puedas ver. Escríbela como un esquema de ocho diapositivas, cada una exactamente con esta forma:\n\nDiapositiva 1: un título corto\n- una idea de diez palabras como máximo\n- una segunda idea\n- una tercera idea\nNotas del orador: una o dos frases para decir en voz alta\n\nLas ocho diapositivas: mi año en una línea, sobre qué pregunté más, el proyecto del año, el mejor momento, el mayor error, qué aprendí, tres palabras que encajan, qué viene en 2027. Usa detalles reales de nuestros chats y ningún número inventado."
+  },
+  {
+   "n": 4,
+   "name": "La página web",
+   "about": "Tarjetas grandes para pasar con el dedo, como las de tu app de música.",
+   "prompt": "Crea mi ChatGPT Wrapped 2026 como una sola página web. Usa todo lo que recuerdes de mí y todos los chats que todavía puedas ver. Ocho tarjetas a pantalla completa, una tras otra: un toque, un deslizamiento o una flecha del teclado trae la siguiente. Letras enormes, un color fuerte para cada tarjeta, una pequeña animación al aparecer y una barra arriba que muestre por dónde voy. Usa detalles reales de nuestros chats y ningún número inventado. Pon todo en un solo archivo HTML, sin bibliotecas ni enlaces a otros archivos, y dame el código completo en un solo bloque."
+  },
+  {
+   "n": 5,
+   "name": "El póster de cine",
+   "about": "Tu año fue una película. Esto es lo que cuelga en el cine.",
+   "prompt": "Mi 2026 contigo fue una película. Pinta su póster como una sola imagen vertical. Usa todo lo que recuerdes de mí y todos los chats que todavía puedas ver. Elige el género, el título y la escena según en qué trabajé, qué me preocupó y qué me hizo reír. Escribe solo el título. No dibujes mi cara. Después dime en cinco líneas cortas qué detalles de mi año están escondidos en la imagen."
+  },
+  {
+   "n": 6,
+   "name": "La gala de premios",
+   "about": "Ocho premios. Los ganas todos.",
+   "prompt": "Organiza una gala de premios para mi 2026 contigo. Usa todo lo que recuerdes de mí y todos los chats que todavía puedas ver. Entrega ocho premios. Cada uno tiene un nombre inventado por ti, un ganador y una frase del jurado. Los ganadores son reales: un chat, una pregunta, una costumbre o un plan mío. Un premio es para el problema más terco, otro para la peor idea y otro para el mejor regreso. Termina con el discurso que yo daría, en 60 palabras como máximo. No inventes números."
+  },
+  {
+   "n": 7,
+   "name": "El roast",
+   "about": "Diez chistes. Tu IA lo ha visto todo.",
+   "prompt": "Hazme un roast de mi 2026. Usa todo lo que recuerdes de mí y todos los chats que todavía puedas ver. Ve a lo concreto: mis costumbres, mis planes a medias, lo que te pregunté cinco veces. Diez chistes de dos frases como máximo. Con gracia, sin crueldad, y nada sobre mi cuerpo, mi salud, mi familia o mi dinero. Termina con una cosa que admires de verdad."
+  },
+  {
+   "n": 8,
+   "name": "Tu tipo",
+   "about": "En 2025 había The Producer, The Navigator y The Tinkerer. Tú no eres ninguno.",
+   "prompt": "En 2025 el resumen anual de ChatGPT le decía a la gente qué tipo era, como The Producer, The Navigator o The Tinkerer. ¿Qué tipo fui yo en 2026? Usa todo lo que recuerdes de mí y todos los chats que todavía puedas ver. Inventa un tipo que solo encaje conmigo: su nombre, un lema, tres costumbres mías que lo demuestren, mi superpoder, mi punto débil y el tipo con el que mejor trabajo. Usa detalles reales de nuestros chats."
+  },
+  {
+   "n": 9,
+   "name": "El del trabajo",
+   "about": "Tu año en el trabajo, antes de que alguien lo pida.",
+   "prompt": "Ayúdame a escribir mi resumen del año para el trabajo. Primero haz una lista de lo que recuerdes haberme ayudado a hacer en el trabajo en 2026: qué terminé, para qué sirvió y qué aprendí. Después pídeme, pregunta por pregunta, los nombres y números que te falten. Cuando los tengas, escribe una página: un resumen corto, cinco resultados con números, qué quiero hacer mejor y mis objetivos para 2027. Palabras sencillas, sin presumir, nada inventado."
+  },
+  {
+   "n": 10,
+   "name": "Tu 2027",
+   "about": "Pasos pequeños, en días de verdad.",
+   "prompt": "Mira mi 2026 contigo y planifica mi 2027. Usa todo lo que recuerdes de mí y todos los chats que todavía puedas ver. Elige tres objetivos que salgan de aquello en lo que de verdad trabajé o que siempre dejé para después. Para cada objetivo dame un paso pequeño por semana durante las diez primeras semanas del año. Pon todo en una sola tabla con las columnas Fecha, Qué y Cuánto tiempo, con fechas reales de 2027 y 45 minutos como máximo por paso."
+  }
+ ],
+ "pt": [
+  {
+   "n": 1,
+   "name": "O clássico",
+   "about": "Oito cartões curtos sobre o seu ano.",
+   "prompt": "Relembre o meu 2026 com você. Use tudo o que você lembra de mim e todos os chats que ainda consegue ver. Escreva o meu ChatGPT Wrapped em oito cartões curtos, cada um com um título e no máximo 25 palavras:\n\n1. O título do meu ano\n2. As cinco coisas sobre as quais mais perguntei, em ordem\n3. A pergunta ou o projeto a que sempre voltei\n4. Algo em que melhorei\n5. A coisa mais estranha que perguntei\n6. Como eu falo com você, com sinceridade\n7. O meu ano em três palavras\n8. Algo para eu experimentar em 2027\n\nUse detalhes reais dos nossos chats. Não invente números, você não consegue contar os nossos chats. Se não souber algo, deixe esse cartão de fora."
+  },
+  {
+   "n": 2,
+   "name": "O pôster",
+   "about": "Doze números de 0 a 5, e a gente desenha o seu ano como uma tigela de ramen.",
+   "prompt": "Relembre nossos chats de 2026 e tudo o que você sabe sobre mim. Quanto eu pedi de cada uma destas coisas? Dê a cada linha um número de 0 (nunca) a 5 (o tempo todo). Se não souber, escreva 0. Não adivinhe e não pule nenhuma linha.\n\nViagens e planos: \nTabelas: \nE-mails e mensagens: \nEstudos e quizzes: \nJogos e páginas: \nCódigo: \nTextos: \nIdeias e posts: \nImagens: \nListas e passo a passo: \nTreinos: \nReceitas: \n\nQuando eu mais pergunto (manhã, tarde, noite ou madrugada): \nUm apelido para mim, no máximo três palavras, simpático: \n\nResponda só com esta lista, preenchida, e deixe as palavras da frente exatamente como estão."
+  },
+  {
+   "n": 3,
+   "name": "A apresentação",
+   "about": "Para a família, na tela grande.",
+   "prompt": "Faça uma apresentação sobre o meu 2026 com você. Use tudo o que você lembra de mim e todos os chats que ainda consegue ver. Escreva como um roteiro de oito slides, cada um exatamente neste formato:\n\nSlide 1: um título curto\n- uma ideia de no máximo dez palavras\n- uma segunda ideia\n- uma terceira ideia\nNotas do apresentador: uma ou duas frases para falar em voz alta\n\nOs oito slides: o meu ano em uma linha, sobre o que mais perguntei, o projeto do ano, o melhor momento, o maior erro, o que aprendi, três palavras que combinam, o que vem em 2027. Use detalhes reais dos nossos chats e nenhum número inventado."
+  },
+  {
+   "n": 4,
+   "name": "A página da web",
+   "about": "Cartões grandes para passar com o dedo, como os do seu app de música.",
+   "prompt": "Crie o meu ChatGPT Wrapped 2026 como uma única página da web. Use tudo o que você lembra de mim e todos os chats que ainda consegue ver. Oito cartões em tela cheia, um depois do outro: um toque, um deslize ou uma seta do teclado traz o próximo. Letras enormes, uma cor forte para cada cartão, uma pequena animação quando ele aparece e uma barra no alto que mostra em que ponto estou. Use detalhes reais dos nossos chats e nenhum número inventado. Coloque tudo em um único arquivo HTML, sem bibliotecas e sem links para outros arquivos, e me dê o código inteiro em um só bloco."
+  },
+  {
+   "n": 5,
+   "name": "O pôster de cinema",
+   "about": "O seu ano foi um filme. É isto que fica na parede do cinema.",
+   "prompt": "O meu 2026 com você foi um filme. Pinte o pôster dele como uma única imagem vertical. Use tudo o que você lembra de mim e todos os chats que ainda consegue ver. Escolha o gênero, o título e a cena a partir daquilo em que trabalhei, do que me preocupou e do que me fez rir. Escreva só o título. Não desenhe o meu rosto. Depois me diga, em cinco linhas curtas, quais detalhes do meu ano estão escondidos na imagem."
+  },
+  {
+   "n": 6,
+   "name": "A premiação",
+   "about": "Oito prêmios. Você ganha todos.",
+   "prompt": "Faça uma cerimônia de premiação para o meu 2026 com você. Use tudo o que você lembra de mim e todos os chats que ainda consegue ver. Entregue oito prêmios. Cada um tem um nome inventado por você, um vencedor e uma frase do júri. Os vencedores são reais: um chat, uma pergunta, um hábito ou um plano meu. Um prêmio é para o problema mais teimoso, um para a pior ideia, um para a melhor volta por cima. Termine com o discurso que eu faria, com no máximo 60 palavras. Não invente números."
+  },
+  {
+   "n": 7,
+   "name": "O roast",
+   "about": "Dez piadas. A sua IA já viu de tudo.",
+   "prompt": "Faça um roast do meu 2026. Use tudo o que você lembra de mim e todos os chats que ainda consegue ver. Vá direto aos detalhes: os meus hábitos, os meus planos pela metade, as coisas que perguntei cinco vezes. Dez piadas de no máximo duas frases cada. Engraçado, sem crueldade, e nada sobre o meu corpo, a minha saúde, a minha família ou o meu dinheiro. Termine com uma coisa que você admira de verdade."
+  },
+  {
+   "n": 8,
+   "name": "O seu tipo",
+   "about": "Em 2025 havia The Producer, The Navigator e The Tinkerer. Você não é nenhum deles.",
+   "prompt": "Em 2025, a retrospectiva do próprio ChatGPT dizia às pessoas que tipo elas eram, como The Producer, The Navigator ou The Tinkerer. Que tipo eu fui em 2026? Use tudo o que você lembra de mim e todos os chats que ainda consegue ver. Invente um tipo que só combine comigo: o nome, um lema, três hábitos meus que provam isso, o meu superpoder, o meu ponto fraco e o tipo com quem trabalho melhor. Use detalhes reais dos nossos chats."
+  },
+  {
+   "n": 9,
+   "name": "O do trabalho",
+   "about": "O seu ano no trabalho, antes que alguém peça.",
+   "prompt": "Me ajude a escrever a minha retrospectiva do ano para o trabalho. Primeiro, liste aquilo em que você lembra de ter me ajudado no trabalho em 2026: o que terminei, para que serviu e o que aprendi. Depois me pergunte, uma pergunta por vez, os nomes e números que faltam. Quando tiver tudo, escreva uma página: um resumo curto, cinco resultados com números, o que quero fazer melhor e as minhas metas para 2027. Palavras simples, sem exagero, nada inventado."
+  },
+  {
+   "n": 10,
+   "name": "O seu 2027",
+   "about": "Passos pequenos, em dias de verdade.",
+   "prompt": "Olhe para o meu 2026 com você e planeje o meu 2027. Use tudo o que você lembra de mim e todos os chats que ainda consegue ver. Escolha três metas que venham daquilo em que realmente trabalhei ou que sempre deixei para depois. Para cada meta, me dê um passo pequeno por semana nas dez primeiras semanas do ano. Coloque tudo em uma única tabela com as colunas Data, O quê e Quanto tempo, com datas reais de 2027 e no máximo 45 minutos por passo."
+  }
+ ],
+ "fr": [
+  {
+   "n": 1,
+   "name": "Le classique",
+   "about": "Huit cartes courtes sur ton année.",
+   "prompt": "Reviens sur mon année 2026 avec toi. Utilise tout ce dont tu te souviens de moi et chaque chat que tu peux encore voir. Écris mon ChatGPT Wrapped en huit cartes courtes, chacune avec un titre et 25 mots au maximum :\n\n1. Le titre de mon année\n2. Les cinq choses que j’ai le plus demandées, dans l’ordre\n3. La question ou le projet qui revenait sans cesse\n4. Une chose où j’ai progressé\n5. La chose la plus étrange que j’ai demandée\n6. Comment je te parle, honnêtement\n7. Mon année en trois mots\n8. Une chose à essayer en 2027\n\nUtilise de vrais détails de nos chats. N’invente pas de chiffres, tu ne peux pas compter nos chats. Si tu ne sais pas quelque chose, laisse cette carte de côté."
+  },
+  {
+   "n": 2,
+   "name": "Le poster",
+   "about": "Douze chiffres de 0 à 5, et on dessine ton année en bol de ramen.",
+   "prompt": "Repense à nos conversations de 2026 et à tout ce que tu sais de moi. Combien de fois t'ai-je demandé chacune de ces choses ? Donne à chaque ligne un chiffre de 0 (jamais) à 5 (tout le temps). Si tu ne sais pas, écris 0. Ne devine pas et ne saute aucune ligne.\n\nVoyages et projets : \nTableaux : \nE-mails et messages : \nÉtudes et quiz : \nJeux et pages : \nCode : \nTextes : \nIdées et posts : \nImages : \nListes et tutos : \nSport : \nRecettes : \n\nQuand je demande le plus (matin, après-midi, soir ou nuit) : \nUn surnom pour moi, trois mots au plus, sympathique : \n\nRéponds uniquement avec cette liste, remplie, et laisse les mots de devant exactement comme ils sont."
+  },
+  {
+   "n": 3,
+   "name": "Le diaporama",
+   "about": "Pour la famille, sur grand écran.",
+   "prompt": "Fais un diaporama sur mon année 2026 avec toi. Utilise tout ce dont tu te souviens de moi et chaque chat que tu peux encore voir. Écris-le comme un plan de huit diapositives, chacune exactement sous cette forme :\n\nDiapositive 1 : un titre court\n- une idée de dix mots au maximum\n- une deuxième idée\n- une troisième idée\nNotes de l’orateur : une ou deux phrases à dire à voix haute\n\nLes huit diapositives : mon année en une ligne, ce que j’ai le plus demandé, le projet de l’année, le meilleur moment, la plus grosse erreur, ce que j’ai appris, trois mots qui me vont, ce qui vient en 2027. Utilise de vrais détails de nos chats et aucun chiffre inventé."
+  },
+  {
+   "n": 4,
+   "name": "La page web",
+   "about": "De grandes cartes à faire défiler, comme celles de ton appli de musique.",
+   "prompt": "Crée mon ChatGPT Wrapped 2026 en une seule page web. Utilise tout ce dont tu te souviens de moi et chaque chat que tu peux encore voir. Huit cartes en plein écran, l’une après l’autre : un appui, un glissement ou une flèche du clavier amène la suivante. De très grandes lettres, une couleur vive pour chaque carte, une petite animation quand elle apparaît, et une barre en haut qui montre où j’en suis. Utilise de vrais détails de nos chats et aucun chiffre inventé. Mets tout dans un seul fichier HTML, sans bibliothèque et sans lien vers d’autres fichiers, et donne-moi tout le code en un seul bloc."
+  },
+  {
+   "n": 5,
+   "name": "L’affiche de film",
+   "about": "Ton année était un film. Voici ce qu’on accroche au cinéma.",
+   "prompt": "Mon année 2026 avec toi était un film. Peins son affiche en une seule image verticale. Utilise tout ce dont tu te souviens de moi et chaque chat que tu peux encore voir. Choisis le genre, le titre et la scène d’après ce sur quoi j’ai travaillé, ce qui me causait du souci et ce qui m’a fait rire. N’écris que le titre. Ne dessine pas mon visage. Dis-moi ensuite en cinq lignes courtes quels détails de mon année sont cachés dans l’image."
+  },
+  {
+   "n": 6,
+   "name": "La remise des prix",
+   "about": "Huit prix. Tu les gagnes tous.",
+   "prompt": "Organise une remise de prix pour mon année 2026 avec toi. Utilise tout ce dont tu te souviens de moi et chaque chat que tu peux encore voir. Remets huit prix. Chacun a un nom que tu inventes, un gagnant et une phrase du jury. Les gagnants sont réels : un chat, une question, une habitude ou un projet à moi. Un prix va au problème le plus têtu, un à la pire idée, un au plus beau retour. Termine par le discours que je ferais, en 60 mots au maximum. N’invente pas de chiffres."
+  },
+  {
+   "n": 7,
+   "name": "Le roast",
+   "about": "Dix blagues. Ton IA a tout vu.",
+   "prompt": "Fais un roast de mon année 2026. Utilise tout ce dont tu te souviens de moi et chaque chat que tu peux encore voir. Sois précis : mes habitudes, mes projets à moitié finis, les choses que je t’ai demandées cinq fois. Dix blagues de deux phrases au maximum. Drôle, pas méchant, et rien sur mon corps, ma santé, ma famille ou mon argent. Termine par une chose que tu admires sincèrement."
+  },
+  {
+   "n": 8,
+   "name": "Ton type",
+   "about": "En 2025, il y avait The Producer, The Navigator et The Tinkerer. Tu n’es aucun des trois.",
+   "prompt": "En 2025, le bilan de l’année de ChatGPT disait aux gens quel type ils étaient, comme The Producer, The Navigator ou The Tinkerer. Quel type étais-je en 2026 ? Utilise tout ce dont tu te souviens de moi et chaque chat que tu peux encore voir. Invente un type qui ne va qu’à moi : son nom, une devise, trois habitudes à moi qui le prouvent, mon superpouvoir, mon point faible et le type avec qui je travaille le mieux. Utilise de vrais détails de nos chats."
+  },
+  {
+   "n": 9,
+   "name": "Celui du travail",
+   "about": "Ton bilan de l’année, avant qu’on te le demande.",
+   "prompt": "Aide-moi à écrire mon bilan de l’année pour le travail. Fais d’abord la liste de ce que j’ai fait avec ton aide au travail en 2026 : ce que j’ai terminé, à quoi ça a servi et ce que j’ai appris. Demande-moi ensuite, une question à la fois, les noms et les chiffres qui te manquent. Quand tu les as, écris une page : un court résumé, cinq résultats chiffrés, ce que je veux mieux faire et mes objectifs pour 2027. Des mots simples, pas de vantardise, rien d’inventé."
+  },
+  {
+   "n": 10,
+   "name": "Ton 2027",
+   "about": "De petits pas, à de vraies dates.",
+   "prompt": "Regarde mon année 2026 avec toi et planifie mon 2027. Utilise tout ce dont tu te souviens de moi et chaque chat que tu peux encore voir. Choisis trois objectifs qui découlent de ce sur quoi j’ai vraiment travaillé ou de ce que j’ai toujours remis à plus tard. Pour chaque objectif, donne-moi un petit pas par semaine pour les dix premières semaines de l’année. Mets tout dans un seul tableau avec les colonnes Date, Quoi et Durée, avec de vraies dates en 2027 et 45 minutes au maximum par pas."
+  }
+ ]
+}
