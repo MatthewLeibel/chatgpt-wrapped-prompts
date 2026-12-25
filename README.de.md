@@ -1,6 +1,6 @@
 # ChatGPT Wrapped 2026: zehn Prompts auf Deutsch
 
-[English](README.md) · **Deutsch** · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md)
+[English](README.md) · **Deutsch** · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [Bahasa Indonesia](README.id.md) · [日本語](README.ja.md)
 
 [![ChatGPT Wrapped 2026: zehn Prompts auf Deutsch](pictures/de.jpg)](https://getramenai.com/de/chatgpt-wrapped-prompt/)
 

@@ -1,6 +1,6 @@
 # Retrospectiva do ChatGPT 2026: dez prompts em português
 
-[English](README.md) · [Deutsch](README.de.md) · [Español](README.es.md) · **Português** · [Français](README.fr.md)
+[English](README.md) · [Deutsch](README.de.md) · [Español](README.es.md) · **Português** · [Français](README.fr.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [Bahasa Indonesia](README.id.md) · [日本語](README.ja.md)
 
 [![Retrospectiva do ChatGPT 2026: dez prompts em português](pictures/pt.jpg)](https://getramenai.com/pt/prompt-retrospectiva-chatgpt/)
 

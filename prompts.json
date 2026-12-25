@@ -308,5 +308,377 @@
    "about": "De petits pas, à de vraies dates.",
    "prompt": "Regarde mon année 2026 avec toi et planifie mon 2027. Utilise tout ce dont tu te souviens de moi et chaque chat que tu peux encore voir. Choisis trois objectifs qui découlent de ce sur quoi j’ai vraiment travaillé ou de ce que j’ai toujours remis à plus tard. Pour chaque objectif, donne-moi un petit pas par semaine pour les dix premières semaines de l’année. Mets tout dans un seul tableau avec les colonnes Date, Quoi et Durée, avec de vraies dates en 2027 et 45 minutes au maximum par pas."
   }
+ ],
+ "it": [
+  {
+   "n": 1,
+   "name": "Il classico",
+   "about": "Otto schede brevi sul tuo anno.",
+   "prompt": "Ripercorri il mio 2026 con te. Usa tutto quello che ricordi di me e ogni chat che riesci ancora a vedere. Scrivi il mio ChatGPT Wrapped in otto schede brevi, ognuna con un titolo e al massimo 25 parole:\n\n1. Il titolo del mio anno\n2. Le cinque cose che ho chiesto di più, in ordine\n3. La domanda o il progetto che tornava sempre\n4. Una cosa che ora mi riesce meglio\n5. La cosa più strana che ho chiesto\n6. Come ti parlo, onestamente\n7. Il mio anno in tre parole\n8. Una cosa da provare nel 2027\n\nUsa dettagli veri delle nostre chat. Non inventare numeri, non puoi contare le nostre chat. Se non sai qualcosa, lascia fuori quella scheda."
+  },
+  {
+   "n": 2,
+   "name": "Il poster",
+   "about": "Dodici numeri da 0 a 5, e disegniamo il tuo anno come una ciotola di ramen.",
+   "prompt": "Ripensa alle nostre chat del 2026 e a tutto quello che ricordi di me. Quanto ti ho chiesto ognuna di queste cose? Dai a ogni riga un numero da 0 (mai) a 5 (di continuo). Se non lo sai, scrivi 0. Non tirare a indovinare e non saltare nessuna riga.\n\nViaggi e piani: \nTabelle: \nEmail e messaggi: \nStudio e quiz: \nGiochi e pagine: \nCodice: \nTesti: \nIdee e post: \nImmagini: \nListe e istruzioni: \nAllenamenti: \nRicette: \n\nQuando chiedo di più (mattina, pomeriggio, sera o notte): \nUn soprannome per me, al massimo tre parole, gentile: \n\nRispondi solo con questa lista compilata, con le parole davanti esattamente come sono."
+  },
+  {
+   "n": 3,
+   "name": "La presentazione",
+   "about": "Per la famiglia, sul grande schermo.",
+   "prompt": "Fai una presentazione sul mio 2026 con te. Usa tutto quello che ricordi di me e ogni chat che riesci ancora a vedere. Scrivila come scaletta di otto diapositive, ognuna esattamente in questa forma:\n\nDiapositiva 1: un titolo breve\n- un punto di dieci parole al massimo\n- un secondo punto\n- un terzo punto\nNote del relatore: una o due frasi da dire a voce\n\nLe otto diapositive: il mio anno in una riga, che cosa ho chiesto di più, il progetto dell’anno, il momento migliore, l’errore più grande, che cosa ho imparato, tre parole adatte, che cosa arriva nel 2027. Usa dettagli veri delle nostre chat e nessun numero inventato."
+  },
+  {
+   "n": 4,
+   "name": "La pagina web",
+   "about": "Grandi schede da sfogliare, come quelle della tua app di musica.",
+   "prompt": "Crea il mio ChatGPT Wrapped 2026 come un’unica pagina web. Usa tutto quello che ricordi di me e ogni chat che riesci ancora a vedere. Otto schede a tutto schermo, una dopo l’altra: un tocco, uno scorrimento o una freccia della tastiera porta la successiva. Caratteri enormi, un colore forte per ogni scheda, una piccola animazione quando appare e una barra in alto che mostra a che punto sono. Usa dettagli veri delle nostre chat e nessun numero inventato. Metti tutto in un unico file HTML, senza librerie e senza collegamenti ad altri file, e dammi il codice intero in un solo blocco."
+  },
+  {
+   "n": 5,
+   "name": "La locandina",
+   "about": "Il tuo anno è stato un film. Questa è appesa fuori dal cinema.",
+   "prompt": "Il mio 2026 con te è stato un film. Dipingi la sua locandina come un’unica immagine verticale. Usa tutto quello che ricordi di me e ogni chat che riesci ancora a vedere. Scegli il genere, il titolo e la scena in base a ciò su cui ho lavorato, a ciò che mi ha dato pensieri e a ciò che mi ha fatto ridere. Scrivi solo il titolo. Non disegnare il mio viso. Poi dimmi in cinque righe brevi quali dettagli del mio anno sono nascosti nell’immagine."
+  },
+  {
+   "n": 6,
+   "name": "La premiazione",
+   "about": "Otto premi. Li vinci tutti tu.",
+   "prompt": "Organizza una cerimonia di premiazione per il mio 2026 con te. Usa tutto quello che ricordi di me e ogni chat che riesci ancora a vedere. Assegna otto premi. Ognuno ha un nome inventato da te, un vincitore e una frase della giuria. I vincitori sono veri: una chat, una domanda, un’abitudine o un mio piano. Un premio va al problema più testardo, uno all’idea peggiore, uno al ritorno migliore. Chiudi con il discorso che farei io, in 60 parole al massimo. Non inventare numeri."
+  },
+  {
+   "n": 7,
+   "name": "Il roast",
+   "about": "Dieci battute. La tua IA ha visto tutto.",
+   "prompt": "Fai un roast del mio 2026. Usa tutto quello che ricordi di me e ogni chat che riesci ancora a vedere. Vai sul concreto: le mie abitudini, i miei piani a metà, le cose che ti ho chiesto cinque volte. Dieci battute di due frasi al massimo. Divertente, non crudele, e niente sul mio corpo, la mia salute, la mia famiglia o i miei soldi. Chiudi con una cosa che ammiri davvero."
+  },
+  {
+   "n": 8,
+   "name": "Il tuo tipo",
+   "about": "Nel 2025 c’erano The Producer, The Navigator e The Tinkerer. Tu non sei nessuno di loro.",
+   "prompt": "Nel 2025 il riepilogo dell’anno di ChatGPT diceva alle persone che tipo erano, per esempio The Producer, The Navigator o The Tinkerer. Che tipo ero io nel 2026? Usa tutto quello che ricordi di me e ogni chat che riesci ancora a vedere. Inventa un tipo che vada bene solo per me: il nome, un motto, tre mie abitudini che lo dimostrano, il mio superpotere, il mio punto debole e il tipo con cui lavoro meglio. Usa dettagli veri delle nostre chat."
+  },
+  {
+   "n": 9,
+   "name": "Quello per il lavoro",
+   "about": "Il tuo anno al lavoro, prima che qualcuno lo chieda.",
+   "prompt": "Aiutami a scrivere il mio riepilogo dell’anno per il lavoro. Prima elenca le cose di lavoro in cui ricordi di avermi dato una mano nel 2026: che cosa ho finito, a che cosa è servito e che cosa ho imparato. Poi chiedimi, una domanda alla volta, i nomi e i numeri che ti mancano. Quando li hai, scrivi una pagina: un breve riassunto, cinque risultati con i numeri, che cosa voglio fare meglio e i miei obiettivi per il 2027. Parole semplici, senza vantarsi, niente di inventato."
+  },
+  {
+   "n": 10,
+   "name": "Il tuo 2027",
+   "about": "Piccoli passi, in giorni veri.",
+   "prompt": "Guarda il mio 2026 con te e pianifica il mio 2027. Usa tutto quello che ricordi di me e ogni chat che riesci ancora a vedere. Scegli tre obiettivi che nascono da ciò su cui ho lavorato davvero o che ho sempre rimandato. Per ogni obiettivo dammi un piccolo passo a settimana per le prime dieci settimane dell’anno. Metti tutto in un’unica tabella con le colonne Data, Che cosa e Quanto tempo, con date vere del 2027 e al massimo 45 minuti per passo."
+  }
+ ],
+ "nl": [
+  {
+   "n": 1,
+   "name": "De klassieker",
+   "about": "Acht korte kaarten over je jaar.",
+   "prompt": "Kijk terug op mijn 2026 met jou. Gebruik alles wat je over mij onthoudt en elke chat die je nog kunt zien. Schrijf mijn ChatGPT Wrapped als acht korte kaarten, elk met een kop en hoogstens 25 woorden:\n\n1. De titel van mijn jaar\n2. De vijf dingen waar ik het meest naar vroeg, op volgorde\n3. De vraag of het project waar ik steeds op terugkwam\n4. Iets waar ik beter in ben geworden\n5. Het vreemdste wat ik vroeg\n6. Hoe ik tegen je praat, eerlijk\n7. Mijn jaar in drie woorden\n8. Eén ding om in 2027 te proberen\n\nGebruik echte details uit onze chats. Verzin geen cijfers, je kunt onze chats niet tellen. Weet je iets niet, laat die kaart dan weg."
+  },
+  {
+   "n": 2,
+   "name": "De poster",
+   "about": "Twaalf cijfers van 0 tot 5, en wij tekenen je jaar als een kom ramen.",
+   "prompt": "Kijk terug op onze chats in 2026 en op alles wat je over mij onthoudt. Hoe vaak vroeg ik je om elk van deze dingen? Geef elke regel een cijfer van 0 (nooit) tot 5 (de hele tijd). Weet je het niet, schrijf dan 0. Raad niet en sla geen regel over.\n\nReizen en plannen: \nTabellen: \nE-mails en berichten: \nStudie en quizzen: \nSpellen en pagina’s: \nCode: \nTeksten: \nIdeeën en posts: \nAfbeeldingen: \nLijsten en uitleg: \nTrainingen: \nRecepten: \n\nWanneer ik het meest vraag (ochtend, middag, avond of nacht): \nEen bijnaam voor mij, hoogstens drie woorden, vriendelijk: \n\nAntwoord alleen met deze lijst, ingevuld, met de woorden vooraan precies zoals ze zijn."
+  },
+  {
+   "n": 3,
+   "name": "De diavoorstelling",
+   "about": "Voor de familie, op het grote scherm.",
+   "prompt": "Maak een diavoorstelling over mijn 2026 met jou. Gebruik alles wat je over mij onthoudt en elke chat die je nog kunt zien. Schrijf het als een opzet van acht slides, elk precies in deze vorm:\n\nSlide 1: een korte kop\n- een punt van hoogstens tien woorden\n- een tweede punt\n- een derde punt\nNotities: één of twee zinnen om hardop te zeggen\n\nDe acht slides: mijn jaar in één regel, waar ik het meest naar vroeg, het project van het jaar, het beste moment, de grootste fout, wat ik leerde, drie woorden die passen, wat er in 2027 komt. Gebruik echte details uit onze chats en geen verzonnen cijfers."
+  },
+  {
+   "n": 4,
+   "name": "De webpagina",
+   "about": "Grote kaarten om doorheen te tikken, zoals in je muziekapp.",
+   "prompt": "Bouw mijn ChatGPT Wrapped 2026 als één webpagina. Gebruik alles wat je over mij onthoudt en elke chat die je nog kunt zien. Acht kaarten over het hele scherm, de een na de ander: een tik, een veeg of een pijltjestoets brengt de volgende. Enorme letters, een felle kleur voor elke kaart, een kleine animatie als hij verschijnt en bovenaan een balk die laat zien hoe ver ik ben. Gebruik echte details uit onze chats en geen verzonnen cijfers. Zet alles in één HTML-bestand, zonder bibliotheken en zonder links naar andere bestanden, en geef me de hele code in één blok."
+  },
+  {
+   "n": 5,
+   "name": "De filmposter",
+   "about": "Je jaar was een film. Dit hangt er in de bioscoop.",
+   "prompt": "Mijn 2026 met jou was een film. Schilder de poster ervan als één staande afbeelding. Gebruik alles wat je over mij onthoudt en elke chat die je nog kunt zien. Kies het genre, de titel en de scène op basis van waar ik aan werkte, waar ik me zorgen over maakte en waar ik om moest lachen. Zet alleen de titel erop. Teken mijn gezicht niet. Vertel me daarna in vijf korte regels welke details van mijn jaar in de afbeelding verstopt zitten."
+  },
+  {
+   "n": 6,
+   "name": "De prijsuitreiking",
+   "about": "Acht prijzen. Jij wint ze allemaal.",
+   "prompt": "Houd een prijsuitreiking voor mijn 2026 met jou. Gebruik alles wat je over mij onthoudt en elke chat die je nog kunt zien. Reik acht prijzen uit. Elke prijs heeft een naam die jij verzint, een winnaar en één zin van de jury. De winnaars zijn echt: een chat, een vraag, een gewoonte of een plan van mij. Eén prijs is voor het hardnekkigste probleem, één voor het slechtste idee, één voor de beste comeback. Sluit af met de toespraak die ik zou houden, in hoogstens 60 woorden. Verzin geen cijfers."
+  },
+  {
+   "n": 7,
+   "name": "De roast",
+   "about": "Tien grappen. Je AI heeft alles gezien.",
+   "prompt": "Roast mijn 2026. Gebruik alles wat je over mij onthoudt en elke chat die je nog kunt zien. Wees concreet: mijn gewoontes, mijn halve plannen, de dingen die ik je vijf keer vroeg. Tien grappen van hoogstens twee zinnen. Grappig, niet gemeen, en niets over mijn lichaam, mijn gezondheid, mijn familie of mijn geld. Sluit af met één ding dat je echt bewondert."
+  },
+  {
+   "n": 8,
+   "name": "Jouw type",
+   "about": "In 2025 waren er The Producer, The Navigator en The Tinkerer. Jij bent geen van hen.",
+   "prompt": "In 2025 vertelde het jaaroverzicht van ChatGPT mensen welk type ze zijn, zoals The Producer, The Navigator of The Tinkerer. Welk type was ik in 2026? Gebruik alles wat je over mij onthoudt en elke chat die je nog kunt zien. Verzin een type dat alleen bij mij past: de naam, een motto, drie gewoontes van mij die het bewijzen, mijn superkracht, mijn zwakke plek en het type waarmee ik het best samenwerk. Gebruik echte details uit onze chats."
+  },
+  {
+   "n": 9,
+   "name": "Die voor je werk",
+   "about": "Je jaar op het werk, voordat iemand ernaar vraagt.",
+   "prompt": "Help me mijn jaaroverzicht voor het werk te schrijven. Noem eerst waar je me in 2026 bij mijn werk mee hielp, voor zover je dat nog weet: wat ik afmaakte, waar het goed voor was en wat ik leerde. Vraag me daarna, één vraag tegelijk, naar de namen en cijfers die je mist. Als je die hebt, schrijf dan één pagina: een korte samenvatting, vijf resultaten met cijfers, wat ik beter wil doen en mijn doelen voor 2027. Gewone woorden, geen opschepperij, niets verzonnen."
+  },
+  {
+   "n": 10,
+   "name": "Jouw 2027",
+   "about": "Kleine stappen, op echte dagen.",
+   "prompt": "Kijk naar mijn 2026 met jou en plan mijn 2027. Gebruik alles wat je over mij onthoudt en elke chat die je nog kunt zien. Kies drie doelen die volgen uit waar ik echt aan werkte of wat ik steeds uitstelde. Geef me voor elk doel één kleine stap per week voor de eerste tien weken van het jaar. Zet alles in één tabel met de kolommen Datum, Wat en Hoe lang, met echte datums in 2027 en hoogstens 45 minuten per stap."
+  }
+ ],
+ "pl": [
+  {
+   "n": 1,
+   "name": "Klasyk",
+   "about": "Osiem krótkich kart o twoim roku.",
+   "prompt": "Spójrz wstecz na mój rok 2026 z tobą. Wykorzystaj wszystko, co o mnie pamiętasz, i każdy czat, który jeszcze widzisz. Napisz mój ChatGPT Wrapped jako osiem krótkich kart, każda z nagłówkiem i najwyżej 25 słowami:\n\n1. Tytuł mojego roku\n2. Pięć najczęstszych tematów moich pytań, po kolei\n3. Pytanie albo projekt, który ciągle wracał\n4. Coś, co idzie mi teraz lepiej\n5. Moje najdziwniejsze pytanie\n6. Jak się do ciebie odzywam, szczerze\n7. Mój rok w trzech słowach\n8. Jedna rzecz do wypróbowania w 2027\n\nUżyj prawdziwych szczegółów z naszych czatów. Nie wymyślaj liczb, nie umiesz policzyć naszych czatów. Jeśli czegoś nie wiesz, pomiń tę kartę."
+  },
+  {
+   "n": 2,
+   "name": "Plakat",
+   "about": "Dwanaście liczb od 0 do 5, a my narysujemy twój rok jako miskę ramenu.",
+   "prompt": "Spójrz wstecz na nasze czaty z 2026 roku i na wszystko, co o mnie pamiętasz. Jak często pojawiały się moje prośby o każdą z tych rzeczy? Daj każdej linii liczbę od 0 (nigdy) do 5 (cały czas). Jeśli nie wiesz, wpisz 0. Nie zgaduj i nie pomijaj żadnej linii.\n\nPodróże i plany: \nTabele: \nE-maile i wiadomości: \nNauka i quizy: \nGry i strony: \nKod: \nTeksty: \nPomysły i posty: \nObrazy: \nListy i poradniki: \nTreningi: \nPrzepisy: \n\nKiedy pytam najczęściej (rano, po południu, wieczorem czy w nocy): \nPrzezwisko dla mnie, najwyżej trzy słowa, życzliwe: \n\nOdpowiedz tylko tą listą, wypełnioną, ze słowami na początku dokładnie takimi, jakie są."
+  },
+  {
+   "n": 3,
+   "name": "Pokaz slajdów",
+   "about": "Dla rodziny, na dużym ekranie.",
+   "prompt": "Zrób pokaz slajdów o moim roku 2026 z tobą. Wykorzystaj wszystko, co o mnie pamiętasz, i każdy czat, który jeszcze widzisz. Napisz go jako plan ośmiu slajdów, każdy dokładnie w tej formie:\n\nSlajd 1: krótki nagłówek\n- jeden punkt, najwyżej dziesięć słów\n- drugi punkt\n- trzeci punkt\nNotatki prelegenta: jedno lub dwa zdania do powiedzenia na głos\n\nOsiem slajdów: mój rok w jednym zdaniu, moje najczęstsze pytania, projekt roku, najlepszy moment, największa pomyłka, najważniejsza lekcja, trzy pasujące słowa, co przyniesie 2027. Użyj prawdziwych szczegółów z naszych czatów i żadnych wymyślonych liczb."
+  },
+  {
+   "n": 4,
+   "name": "Strona internetowa",
+   "about": "Duże karty do przeklikania, jak w twojej aplikacji z muzyką.",
+   "prompt": "Zbuduj mój ChatGPT Wrapped 2026 jako jedną stronę internetową. Wykorzystaj wszystko, co o mnie pamiętasz, i każdy czat, który jeszcze widzisz. Osiem kart na cały ekran, jedna po drugiej: dotknięcie, przesunięcie palcem albo strzałka na klawiaturze pokazuje następną. Ogromne litery, jeden mocny kolor na każdą kartę, mała animacja, gdy karta się pojawia, i pasek u góry, który pokazuje, jak daleko jestem. Użyj prawdziwych szczegółów z naszych czatów i żadnych wymyślonych liczb. Umieść wszystko w jednym pliku HTML, bez bibliotek i bez linków do innych plików, i podaj mi cały kod w jednym bloku."
+  },
+  {
+   "n": 5,
+   "name": "Plakat filmowy",
+   "about": "Twój rok był filmem. To wisi przed kinem.",
+   "prompt": "Mój rok 2026 z tobą był filmem. Namaluj jego plakat jako jeden pionowy obraz. Wykorzystaj wszystko, co o mnie pamiętasz, i każdy czat, który jeszcze widzisz. Wybierz gatunek, tytuł i scenę na podstawie tego, nad czym pracuję, co mnie martwiło i co mnie rozśmieszyło. Umieść na nim tylko tytuł. Nie rysuj mojej twarzy. Potem opisz mi w pięciu krótkich linijkach, jakie szczegóły mojego roku są ukryte w obrazie."
+  },
+  {
+   "n": 6,
+   "name": "Gala nagród",
+   "about": "Osiem nagród. Wszystkie dla ciebie.",
+   "prompt": "Urządź galę nagród dla mojego roku 2026 z tobą. Wykorzystaj wszystko, co o mnie pamiętasz, i każdy czat, który jeszcze widzisz. Rozdaj osiem nagród. Każda ma nazwę, którą wymyślisz, zwycięzcę i jedno zdanie od jury. Zwycięzcy są prawdziwi: czat, pytanie, nawyk albo mój plan. Jedna nagroda jest dla najbardziej upartego problemu, jedna dla najgorszego pomysłu, jedna za najlepszy powrót. Zakończ moją mową dziękczynną, najwyżej 60 słów. Nie wymyślaj liczb."
+  },
+  {
+   "n": 7,
+   "name": "Roast",
+   "about": "Dziesięć żartów. Twoja AI widziała wszystko.",
+   "prompt": "Zrób roast mojego roku 2026. Wykorzystaj wszystko, co o mnie pamiętasz, i każdy czat, który jeszcze widzisz. Mów konkretnie: moje nawyki, moje niedokończone plany, pytania, które padły pięć razy. Dziesięć żartów, każdy najwyżej dwa zdania. Śmiesznie, nie okrutnie, i nic o moim ciele, zdrowiu, rodzinie ani pieniądzach. Zakończ jedną rzeczą, którą naprawdę podziwiasz."
+  },
+  {
+   "n": 8,
+   "name": "Twój typ",
+   "about": "W 2025 roku byli The Producer, The Navigator i The Tinkerer. Ty nie jesteś żadnym z nich.",
+   "prompt": "W 2025 roku podsumowanie roku ChatGPT mówiło ludziom, jakim są typem, na przykład The Producer, The Navigator albo The Tinkerer. Jaki był mój typ w 2026? Wykorzystaj wszystko, co o mnie pamiętasz, i każdy czat, który jeszcze widzisz. Wymyśl typ, który pasuje tylko do mnie: nazwa, motto, trzy moje nawyki, które to potwierdzają, moja supermoc, mój słaby punkt i typ, z którym pracuje mi się najlepiej. Użyj prawdziwych szczegółów z naszych czatów."
+  },
+  {
+   "n": 9,
+   "name": "Ten do pracy",
+   "about": "Twój rok w pracy, zanim ktoś o niego zapyta.",
+   "prompt": "Pomóż mi napisać moje roczne podsumowanie do pracy. Najpierw wypisz sprawy zawodowe, w których pamiętasz swoją pomoc w 2026: co udało się skończyć, do czego to służyło i czego mnie to nauczyło. Potem zapytaj mnie, po jednym pytaniu naraz, o nazwy i liczby, których ci brakuje. Gdy je masz, napisz jedną stronę: krótkie podsumowanie, pięć wyników z liczbami, co chcę robić lepiej i moje cele na 2027. Proste słowa, bez przechwałek, nic wymyślonego."
+  },
+  {
+   "n": 10,
+   "name": "Twój 2027",
+   "about": "Małe kroki, w prawdziwe dni.",
+   "prompt": "Spójrz na mój rok 2026 z tobą i zaplanuj mój 2027. Wykorzystaj wszystko, co o mnie pamiętasz, i każdy czat, który jeszcze widzisz. Wybierz trzy cele, które wynikają z tego, nad czym naprawdę pracuję, albo z tego, co ciągle odkładam. Dla każdego celu daj mi jeden mały krok na tydzień na pierwsze dziesięć tygodni roku. Umieść wszystko w jednej tabeli z kolumnami Data, Co i Ile czasu, z prawdziwymi datami w 2027 i najwyżej 45 minutami na krok."
+  }
+ ],
+ "tr": [
+  {
+   "n": 1,
+   "name": "Klasik",
+   "about": "Yılın hakkında sekiz kısa kart.",
+   "prompt": "Seninle geçen 2026 yılıma dönüp bak. Hakkımda hatırladığın her şeyi ve hâlâ görebildiğin tüm sohbetleri kullan. ChatGPT Wrapped’ımı sekiz kısa kart olarak yaz; her kartta bir başlık ve en fazla 25 kelime olsun:\n\n1. Yılımın başlığı\n2. En çok sorduğum beş şey, sırayla\n3. Sürekli geri döndüğüm soru veya proje\n4. Artık daha iyi yaptığım bir şey\n5. Sorduğum en tuhaf şey\n6. Seninle nasıl konuştuğum, dürüstçe\n7. Üç kelimeyle yılım\n8. 2027’de denemem gereken bir şey\n\nSohbetlerimizden gerçek ayrıntılar kullan. Sayı uydurma, sohbetlerimizi sayamazsın. Bir şeyi bilmiyorsan o kartı atla."
+  },
+  {
+   "n": 2,
+   "name": "Poster",
+   "about": "0’dan 5’e on iki sayı; biz de yılını bir kâse ramen olarak çizelim.",
+   "prompt": "2026’daki sohbetlerimize ve hakkımda hatırladığın her şeye dönüp bak. Bunların her birini senden ne kadar istedim? Her satıra 0 (hiç) ile 5 (sürekli) arasında bir sayı ver. Bilemiyorsan 0 yaz. Tahmin etme ve hiçbir satırı atlama.\n\nGeziler ve planlar: \nTablolar: \nE-postalar ve mesajlar: \nDers ve testler: \nOyunlar ve sayfalar: \nKod: \nYazılar: \nFikirler ve gönderiler: \nGörseller: \nListeler ve rehberler: \nAntrenmanlar: \nYemek tarifleri: \n\nEn çok ne zaman soruyorum (sabah, öğleden sonra, akşam veya gece): \nBana bir lakap, en fazla üç kelime, dostça: \n\nYalnızca bu listeyle cevap ver, doldurulmuş olarak; satır başındaki kelimeler aynen kalsın."
+  },
+  {
+   "n": 3,
+   "name": "Slayt gösterisi",
+   "about": "Aile için, büyük ekranda.",
+   "prompt": "Seninle geçen 2026 yılım hakkında bir slayt gösterisi hazırla. Hakkımda hatırladığın her şeyi ve hâlâ görebildiğin tüm sohbetleri kullan. Sekiz slaytlık bir taslak olarak yaz, her biri tam olarak şu biçimde olsun:\n\nSlayt 1: kısa bir başlık\n- en fazla on kelimelik bir madde\n- ikinci madde\n- üçüncü madde\nKonuşmacı notları: yüksek sesle söylenecek bir iki cümle\n\nSekiz slayt: tek cümleyle yılım, en çok ne sorduğum, yılın projesi, en iyi an, en büyük hata, ne öğrendiğim, bana uyan üç kelime, 2027’de ne var. Sohbetlerimizden gerçek ayrıntılar kullan, uydurma sayı yazma."
+  },
+  {
+   "n": 4,
+   "name": "Web sayfası",
+   "about": "Dokunarak geçilen büyük kartlar, müzik uygulamandakiler gibi.",
+   "prompt": "ChatGPT Wrapped 2026’mı tek bir web sayfası olarak yap. Hakkımda hatırladığın her şeyi ve hâlâ görebildiğin tüm sohbetleri kullan. Arka arkaya sekiz tam ekran kart olsun: bir dokunuş, bir kaydırma veya klavyedeki bir ok tuşu sonrakini getirsin. Kocaman harfler, her kart için canlı bir renk, kart gelirken küçük bir animasyon ve üstte ne kadar ilerlediğimi gösteren bir çubuk olsun. Sohbetlerimizden gerçek ayrıntılar kullan, uydurma sayı yazma. Her şeyi tek bir HTML dosyasına koy; kütüphane ve başka dosyalara bağlantı olmasın. Kodun tamamını tek blokta ver."
+  },
+  {
+   "n": 5,
+   "name": "Film afişi",
+   "about": "Yılın bir filmdi. Sinemanın önünde bu asılı.",
+   "prompt": "Seninle geçen 2026 yılım bir filmdi. Afişini tek bir dikey görsel olarak yap. Hakkımda hatırladığın her şeyi ve hâlâ görebildiğin tüm sohbetleri kullan. Türü, adı ve sahneyi üzerinde çalıştıklarımdan, kafama taktıklarımdan ve beni güldürenlerden çıkar. Üzerine yalnızca filmin adını yaz. Yüzümü çizme. Sonra yılımın hangi ayrıntılarının görselde saklı olduğunu beş kısa satırda anlat."
+  },
+  {
+   "n": 6,
+   "name": "Ödül töreni",
+   "about": "Sekiz ödül. Hepsi senin.",
+   "prompt": "Seninle geçen 2026 yılım için bir ödül töreni düzenle. Hakkımda hatırladığın her şeyi ve hâlâ görebildiğin tüm sohbetleri kullan. Sekiz ödül ver. Her birinin senin uydurduğun bir adı, bir kazananı ve jüriden bir cümlesi olsun. Kazananlar gerçek olsun: bir sohbet, bir soru, bir alışkanlığım veya bir planım. Bir ödül en inatçı soruna, bir ödül en kötü fikre, bir ödül en iyi geri dönüşe gitsin. Sonunda yapacağım teşekkür konuşmasını yaz, en fazla 60 kelime. Sayı uydurma."
+  },
+  {
+   "n": 7,
+   "name": "Roast",
+   "about": "On espri. Yapay zekân her şeyi gördü.",
+   "prompt": "2026 yılımı roast’la. Hakkımda hatırladığın her şeyi ve hâlâ görebildiğin tüm sohbetleri kullan. Somut ol: alışkanlıklarım, yarım kalan planlarım, sana beş kez sorduğum şeyler. Her biri en fazla iki cümlelik on espri yaz. Komik olsun, kırıcı olmasın; bedenim, sağlığım, ailem veya param hakkında hiçbir şey söyleme. Gerçekten takdir ettiğin bir şeyle bitir."
+  },
+  {
+   "n": 8,
+   "name": "Senin tipin",
+   "about": "2025’te The Producer, The Navigator ve The Tinkerer vardı. Sen hiçbiri değilsin.",
+   "prompt": "2025’te ChatGPT’nin yıl özeti insanlara hangi tip olduklarını söylüyordu; örneğin The Producer, The Navigator veya The Tinkerer. Ben 2026’da hangi tiptim? Hakkımda hatırladığın her şeyi ve hâlâ görebildiğin tüm sohbetleri kullan. Yalnızca bana uyan bir tip bul: adı, bir sloganı, bunu kanıtlayan üç alışkanlığım, süper gücüm, zayıf noktam ve en iyi birlikte çalıştığım tip. Sohbetlerimizden gerçek ayrıntılar kullan."
+  },
+  {
+   "n": 9,
+   "name": "İş için olan",
+   "about": "İşteki yılın, kimse sormadan önce.",
+   "prompt": "İş için yıllık değerlendirmemi yazmama yardım et. Önce 2026’da bana yardım ettiğini hatırladığın işleri listele: neyi bitirdim, ne işe yaradı ve ne öğrendim. Sonra eksik olan adları ve sayıları bana tek tek sor. Hepsi tamam olunca bir sayfa yaz: kısa bir özet, sayılarla beş sonuç, neyi daha iyi yapmak istediğim ve 2027 hedeflerim. Sade kelimeler kullan; övünme de uydurma da olmasın."
+  },
+  {
+   "n": 10,
+   "name": "Senin 2027’n",
+   "about": "Küçük adımlar, gerçek günlerde.",
+   "prompt": "Seninle geçen 2026 yılıma bak ve 2027’mi planla. Hakkımda hatırladığın her şeyi ve hâlâ görebildiğin tüm sohbetleri kullan. Gerçekten üzerinde çalıştığım veya sürekli ertelediğim şeylerden çıkan üç hedef seç. Her hedef için yılın ilk on haftasında haftada bir küçük adım ver. Hepsini Tarih, Ne ve Süre sütunları olan tek bir tabloya koy; 2027’den gerçek tarihler olsun ve bir adım en fazla 45 dakika sürsün."
+  }
+ ],
+ "id": [
+  {
+   "n": 1,
+   "name": "Yang klasik",
+   "about": "Delapan kartu singkat tentang tahunmu.",
+   "prompt": "Lihat kembali tahun 2026-ku bersamamu. Gunakan semua yang kamu ingat tentang aku dan setiap chat yang masih bisa kamu lihat. Tulis ChatGPT Wrapped-ku sebagai delapan kartu singkat, masing-masing dengan judul dan paling banyak 25 kata:\n\n1. Judul tahunku\n2. Lima hal yang paling sering kutanyakan, berurutan\n3. Pertanyaan atau proyek yang terus kembali\n4. Sesuatu yang sekarang lebih kukuasai\n5. Hal paling aneh yang kutanyakan\n6. Cara aku bicara denganmu, jujur saja\n7. Tahunku dalam tiga kata\n8. Satu hal untuk dicoba di 2027\n\nPakai detail nyata dari chat kita. Jangan mengarang angka, kamu tidak bisa menghitung chat kita. Kalau ada yang tidak kamu tahu, lewati kartu itu."
+  },
+  {
+   "n": 2,
+   "name": "Poster",
+   "about": "Dua belas angka dari 0 sampai 5, dan kami gambar tahunmu sebagai semangkuk ramen.",
+   "prompt": "Lihat kembali chat kita di 2026 dan semua yang kamu ingat tentang aku. Seberapa sering aku meminta masing-masing hal ini? Beri setiap baris angka dari 0 (tidak pernah) sampai 5 (terus-menerus). Kalau tidak tahu, tulis 0. Jangan menebak dan jangan melewatkan satu baris pun.\n\nPerjalanan dan rencana: \nTabel: \nEmail dan pesan: \nBelajar dan kuis: \nGame dan halaman: \nKode: \nTulisan: \nIde dan postingan: \nGambar: \nDaftar dan panduan: \nOlahraga: \nResep: \n\nKapan aku paling sering bertanya (pagi, siang, malam, atau larut malam): \nJulukan untukku, paling banyak tiga kata, yang ramah: \n\nJawab hanya dengan daftar ini, sudah diisi, dengan kata-kata di depan persis seperti aslinya."
+  },
+  {
+   "n": 3,
+   "name": "Presentasi",
+   "about": "Untuk keluarga, di layar besar.",
+   "prompt": "Buat presentasi tentang tahun 2026-ku bersamamu. Gunakan semua yang kamu ingat tentang aku dan setiap chat yang masih bisa kamu lihat. Tulis sebagai kerangka delapan slide, masing-masing persis dalam bentuk ini:\n\nSlide 1: judul singkat\n- satu poin, paling banyak sepuluh kata\n- poin kedua\n- poin ketiga\nCatatan pembicara: satu atau dua kalimat untuk diucapkan\n\nKedelapan slide: tahunku dalam satu kalimat, apa yang paling sering kutanyakan, proyek tahun ini, momen terbaik, kesalahan terbesar, apa yang kupelajari, tiga kata yang cocok, apa yang datang di 2027. Pakai detail nyata dari chat kita dan jangan ada angka karangan."
+  },
+  {
+   "n": 4,
+   "name": "Halaman web",
+   "about": "Kartu besar yang tinggal diketuk, seperti di aplikasi musikmu.",
+   "prompt": "Buat ChatGPT Wrapped 2026-ku sebagai satu halaman web. Gunakan semua yang kamu ingat tentang aku dan setiap chat yang masih bisa kamu lihat. Delapan kartu layar penuh, satu demi satu: ketukan, geseran, atau tombol panah membawa kartu berikutnya. Huruf raksasa, satu warna berani untuk setiap kartu, animasi kecil saat kartu muncul, dan bilah di atas yang menunjukkan sudah sejauh mana aku. Pakai detail nyata dari chat kita dan jangan ada angka karangan. Masukkan semuanya ke dalam satu file HTML, tanpa library dan tanpa tautan ke file lain, lalu berikan seluruh kodenya dalam satu blok."
+  },
+  {
+   "n": 5,
+   "name": "Poster film",
+   "about": "Tahunmu adalah film. Ini yang terpasang di depan bioskop.",
+   "prompt": "Tahun 2026-ku bersamamu adalah sebuah film. Lukis posternya sebagai satu gambar tegak. Gunakan semua yang kamu ingat tentang aku dan setiap chat yang masih bisa kamu lihat. Pilih genre, judul, dan adegannya dari apa yang kukerjakan, apa yang kukhawatirkan, dan apa yang membuatku tertawa. Tulis hanya judulnya. Jangan gambar wajahku. Setelah itu ceritakan dalam lima baris pendek detail mana dari tahunku yang tersembunyi di gambar itu."
+  },
+  {
+   "n": 6,
+   "name": "Malam penghargaan",
+   "about": "Delapan penghargaan. Semuanya untukmu.",
+   "prompt": "Adakan malam penghargaan untuk tahun 2026-ku bersamamu. Gunakan semua yang kamu ingat tentang aku dan setiap chat yang masih bisa kamu lihat. Berikan delapan penghargaan. Masing-masing punya nama yang kamu karang, satu pemenang, dan satu kalimat dari juri. Pemenangnya nyata: sebuah chat, pertanyaan, kebiasaan, atau rencanaku. Satu penghargaan untuk masalah paling bandel, satu untuk ide terburuk, satu untuk kebangkitan terbaik. Tutup dengan pidato yang akan kusampaikan, paling banyak 60 kata. Jangan mengarang angka."
+  },
+  {
+   "n": 7,
+   "name": "Roasting",
+   "about": "Sepuluh lelucon. AI-mu sudah melihat semuanya.",
+   "prompt": "Roasting tahun 2026-ku. Gunakan semua yang kamu ingat tentang aku dan setiap chat yang masih bisa kamu lihat. Harus spesifik: kebiasaanku, rencanaku yang setengah jadi, hal-hal yang kutanyakan lima kali. Sepuluh lelucon, masing-masing paling banyak dua kalimat. Lucu, tidak kejam, dan jangan menyinggung tubuh, kesehatan, keluarga, atau uangku. Tutup dengan satu hal yang benar-benar kamu kagumi."
+  },
+  {
+   "n": 8,
+   "name": "Tipemu",
+   "about": "Di 2025 ada The Producer, The Navigator, dan The Tinkerer. Kamu bukan salah satunya.",
+   "prompt": "Pada 2025, kilas balik tahunan ChatGPT memberi tahu orang tipe mereka, misalnya The Producer, The Navigator, atau The Tinkerer. Tipe apa aku di 2026? Gunakan semua yang kamu ingat tentang aku dan setiap chat yang masih bisa kamu lihat. Ciptakan tipe yang hanya cocok untukku: namanya, sebuah semboyan, tiga kebiasaanku yang membuktikannya, kekuatan superku, titik lemahku, dan tipe yang paling cocok bekerja denganku. Pakai detail nyata dari chat kita."
+  },
+  {
+   "n": 9,
+   "name": "Yang untuk kerja",
+   "about": "Tahunmu di tempat kerja, sebelum ada yang bertanya.",
+   "prompt": "Bantu aku menulis evaluasi tahunanku untuk pekerjaan. Pertama, daftarkan pekerjaan yang kamu ingat pernah kamu bantu di 2026: apa yang kuselesaikan, untuk apa, dan apa yang kupelajari. Lalu tanyakan kepadaku, satu per satu, nama dan angka yang belum kamu punya. Setelah lengkap, tulis satu halaman: ringkasan singkat, lima hasil dengan angka, apa yang ingin kuperbaiki, dan tujuanku untuk 2027. Kata-kata sederhana, tanpa menyombong, tanpa karangan."
+  },
+  {
+   "n": 10,
+   "name": "2027-mu",
+   "about": "Langkah kecil, di hari yang nyata.",
+   "prompt": "Lihat tahun 2026-ku bersamamu dan rencanakan 2027-ku. Gunakan semua yang kamu ingat tentang aku dan setiap chat yang masih bisa kamu lihat. Pilih tiga tujuan yang muncul dari apa yang benar-benar kukerjakan atau yang terus kutunda. Untuk setiap tujuan, beri aku satu langkah kecil per minggu selama sepuluh minggu pertama tahun itu. Masukkan semuanya ke dalam satu tabel dengan kolom Tanggal, Apa, dan Berapa lama, dengan tanggal nyata di 2027 dan paling banyak 45 menit per langkah."
+  }
+ ],
+ "ja": [
+  {
+   "n": 1,
+   "name": "定番",
+   "about": "あなたの1年を8枚の短いカードに。",
+   "prompt": "あなたと過ごした私の2026年を振り返ってください。私について覚えていることすべてと、まだ見られるチャットをすべて使ってください。私の ChatGPT Wrapped を8枚の短いカードとして書いてください。各カードには見出しをつけ、本文は80文字以内にしてください。\n\n1. 私の1年のタイトル\n2. いちばんよく聞いたこと5つ（順番に）\n3. 何度も戻ってきた質問またはプロジェクト\n4. 前より上手になったこと\n5. いちばん変わった質問\n6. あなたへの私の話し方（正直に）\n7. 3つの言葉で表す私の1年\n8. 2027年に試すとよいこと1つ\n\n私たちのチャットにある本当の内容を使ってください。数字は作らないでください。あなたは私たちのチャットを数えられません。分からないことがあれば、そのカードは省いてください。"
+  },
+  {
+   "n": 2,
+   "name": "ポスター",
+   "about": "0から5までの数字を12個。あなたの1年を1杯のラーメンとして描きます。",
+   "prompt": "2026年の私たちのチャットと、私について覚えていることすべてを振り返ってください。次のそれぞれを、私はどのくらい頼みましたか？各行に0（まったくない）から5（いつも）までの数字をつけてください。分からない場合は0と書いてください。推測はせず、どの行も省かないでください。\n\n旅行と計画: \n表: \nメールとメッセージ: \n勉強とクイズ: \nゲームとページ: \nコード: \n文章: \nアイデアと投稿: \n画像: \nリストと手順: \n運動: \nレシピ: \n\nいちばんよく聞く時間帯（朝、昼、夕方、夜）: \n私のあだ名（3語以内、やさしいもの）: \n\nこのリストだけを埋めて答えてください。行の先頭の言葉はそのまま変えないでください。"
+  },
+  {
+   "n": 3,
+   "name": "スライドショー",
+   "about": "家族みんなで、大きな画面で。",
+   "prompt": "あなたと過ごした私の2026年についてのスライドショーを作ってください。私について覚えていることすべてと、まだ見られるチャットをすべて使ってください。8枚のスライドの構成として、それぞれ必ず次の形で書いてください。\n\nスライド 1: 短い見出し\n- 30文字以内の要点\n- 2つ目の要点\n- 3つ目の要点\n発表者ノート: 声に出して読む1、2文\n\n8枚の内容: 1行で表す私の1年、いちばんよく聞いたこと、今年のプロジェクト、いちばん良かった瞬間、いちばん大きな失敗、学んだこと、ぴったりの3つの言葉、2027年にやってくること。私たちのチャットにある本当の内容を使い、作った数字は入れないでください。"
+  },
+  {
+   "n": 4,
+   "name": "ウェブページ",
+   "about": "音楽アプリのまとめのように、タップでめくる大きなカード。",
+   "prompt": "私の ChatGPT Wrapped 2026 を1つのウェブページとして作ってください。私について覚えていることすべてと、まだ見られるチャットをすべて使ってください。全画面のカードを8枚、順番に表示します。タップ、スワイプ、矢印キーで次のカードに進みます。とても大きな文字、カードごとに大胆な色を1つ、カードが出るときの小さなアニメーション、そしてどこまで進んだかを示すバーを上に入れてください。私たちのチャットにある本当の内容を使い、作った数字は入れないでください。すべてを1つの HTML ファイルにまとめ、ライブラリもほかのファイルへのリンクも使わず、コード全体を1つのブロックで出してください。"
+  },
+  {
+   "n": 5,
+   "name": "映画ポスター",
+   "about": "あなたの1年は映画でした。映画館に貼られているのがこれです。",
+   "prompt": "あなたと過ごした私の2026年は1本の映画でした。そのポスターを縦長の画像1枚で描いてください。私について覚えていることすべてと、まだ見られるチャットをすべて使ってください。ジャンル、タイトル、場面は、私が取り組んだこと、心配したこと、笑ったことから選んでください。入れる文字はタイトルだけにしてください。私の顔は描かないでください。そのあと、私の1年のどんな出来事を画像に隠したのか、短い5行で教えてください。"
+  },
+  {
+   "n": 6,
+   "name": "表彰式",
+   "about": "8つの賞。受賞者は全部あなたです。",
+   "prompt": "あなたと過ごした私の2026年の表彰式を開いてください。私について覚えていることすべてと、まだ見られるチャットをすべて使ってください。賞を8つ贈ってください。それぞれに、あなたが考えた賞の名前、受賞したもの、審査員のひと言をつけてください。受賞するのは本当にあったもの、つまり私のチャット、質問、習慣、計画です。1つはいちばん手ごわかった問題に、1つはいちばんひどいアイデアに、1つは最高の復活に贈ってください。最後に、私がしそうな受賞スピーチを200文字以内で書いてください。数字は作らないでください。"
+  },
+  {
+   "n": 7,
+   "name": "ロースト",
+   "about": "ジョークを10個。あなたの AI は全部見ていました。",
+   "prompt": "私の2026年をローストしてください（愛のあるいじりで）。私について覚えていることすべてと、まだ見られるチャットをすべて使ってください。具体的にお願いします。私の習慣、途中で止まった計画、5回も聞いたことなどです。ジョークを10個、それぞれ2文以内で。面白く、でも意地悪にはならず、私の体、健康、家族、お金には触れないでください。最後に、本当にすごいと思うことを1つ書いてください。"
+  },
+  {
+   "n": 8,
+   "name": "あなたのタイプ",
+   "about": "2025年には The Producer、The Navigator、The Tinkerer がいました。あなたはそのどれでもありません。",
+   "prompt": "2025年、ChatGPT の年間まとめは、The Producer、The Navigator、The Tinkerer のように、その人がどのタイプかを教えてくれました。2026年の私はどんなタイプでしたか？私について覚えていることすべてと、まだ見られるチャットをすべて使ってください。私だけに合うタイプを考えてください。名前、モットー、それを証明する私の習慣3つ、私の強み、弱点、そしていちばん相性よく働けるタイプです。私たちのチャットにある本当の内容を使ってください。"
+  },
+  {
+   "n": 9,
+   "name": "仕事用",
+   "about": "誰かに聞かれる前に、仕事の1年をまとめます。",
+   "prompt": "仕事用に、私の1年の振り返りを書くのを手伝ってください。まず、2026年にあなたが手伝ったと覚えている仕事を挙げてください。何を終えたか、何の役に立ったか、何を学んだかです。次に、足りない名前と数字を1つずつ質問してください。そろったら、1ページにまとめてください。短い要約、数字の入った成果5つ、もっと良くしたいこと、2027年の目標です。分かりやすい言葉で、自慢はせず、作り話も入れないでください。"
+  },
+  {
+   "n": 10,
+   "name": "あなたの2027年",
+   "about": "小さな一歩を、本当の日付で。",
+   "prompt": "あなたと過ごした私の2026年を見て、2027年の計画を立ててください。私について覚えていることすべてと、まだ見られるチャットをすべて使ってください。私が本当に取り組んだこと、またはずっと先延ばしにしてきたことから、目標を3つ選んでください。それぞれの目標について、年の最初の10週間、週に1つの小さなステップをください。すべてを「日付」「内容」「所要時間」の列がある1つの表にまとめ、2027年の実際の日付を使い、1ステップは45分以内にしてください。"
+  }
  ]
 }

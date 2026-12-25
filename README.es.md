@@ -1,6 +1,6 @@
 # Wrapped de ChatGPT 2026: diez prompts en español
 
-[English](README.md) · [Deutsch](README.de.md) · **Español** · [Português](README.pt-BR.md) · [Français](README.fr.md)
+[English](README.md) · [Deutsch](README.de.md) · **Español** · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [Bahasa Indonesia](README.id.md) · [日本語](README.ja.md)
 
 [![Wrapped de ChatGPT 2026: diez prompts en español](pictures/es.jpg)](https://getramenai.com/es/prompt-wrapped-de-chatgpt/)
 
