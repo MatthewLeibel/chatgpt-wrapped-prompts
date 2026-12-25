@@ -680,5 +680,118 @@
    "about": "小さな一歩を、本当の日付で。",
    "prompt": "あなたと過ごした私の2026年を見て、2027年の計画を立ててください。私について覚えていることすべてと、まだ見られるチャットをすべて使ってください。私が本当に取り組んだこと、またはずっと先延ばしにしてきたことから、目標を3つ選んでください。それぞれの目標について、年の最初の10週間、週に1つの小さなステップをください。すべてを「日付」「内容」「所要時間」の列がある1つの表にまとめ、2027年の実際の日付を使い、1ステップは45分以内にしてください。"
   }
+ ],
+ "claude-wrapped": [
+  {
+   "name": "The cards",
+   "about": "Eight cards to tap through, built right in the chat.",
+   "prompt": "Build my Claude Wrapped 2026 as an artifact: one page with eight full-screen cards. Use what you remember about me, and if you can search our past chats, search them season by season, January to December 2026.\n\n1. The title of my year\n2. The three things I came back to most\n3. The project of the year\n4. Something that got easier for me\n5. The strangest thing I asked\n6. How I talk to you, honestly\n7. My year in three words\n8. One thing to try in 2027\n\nA tap, a swipe or an arrow key brings the next card. Huge type, one strong colour for each card, a small animation when it appears. Real details only. Do not write how many chats or messages there were, you cannot count them."
+  },
+  {
+   "name": "The letter",
+   "about": "From somebody who read all of it.",
+   "prompt": "Write me a letter at the end of 2026, from you to me. Use what you remember about me, and if you can search our past chats, search them season by season, January to December 2026. One page. What did you see me work on, what got easier for me, what did I keep putting off, and what would you like me to do in January? Warm and honest, no flattery, no lists. Use real details. Leave out health, money and other people's secrets."
+  },
+  {
+   "name": "The underground map",
+   "about": "Every project is a line, every station something you did.",
+   "prompt": "Draw my 2026 as an underground map: an SVG in an artifact. Use what you remember about me, and if you can search our past chats, search them season by season, January to December 2026. Every project or theme of my year is a line in its own colour, every station is something I asked, made or finished, and lines cross where two themes met. Give the stations short, real names. January is on the left and December on the right. One line stays open at the end, with a last station called 2027. No made-up stations."
+  },
+  {
+   "name": "The roast",
+   "about": "Ten jokes. It was there.",
+   "prompt": "Roast my 2026. Use what you remember about me, and if you can search our past chats, search them season by season, January to December 2026. Be specific: my habits, my half-finished plans, the things I asked you five times. Ten jokes of at most two sentences each. Funny, not cruel, and nothing about my body, my health, my family or my money. End with one thing you honestly admire."
+  },
+  {
+   "name": "The slide show",
+   "about": "For the family, on the big screen.",
+   "prompt": "Make a slide show about my 2026 with you. Use what you remember about me, and if you can search our past chats, search them season by season, January to December 2026. Write it as an outline of eight slides, each in exactly this form:\n\nSlide 1: a short headline\n- a point of at most ten words\n- a second point\n- a third point\nSpeaker notes: one or two sentences to say out loud\n\nThe eight slides: my year in one line, what I asked about most, the project of the year, the best moment, the biggest mistake, what I learned, three words that fit, what comes in 2027. Use real details from our chats and no made-up numbers."
+  },
+  {
+   "name": "Your 2027",
+   "about": "Small steps, on real days.",
+   "prompt": "Look at my 2026 with you and plan my 2027. Use what you remember about me, and if you can search our past chats, search them season by season, January to December 2026. Choose three goals that follow from what I really worked on or kept putting off. For each goal give me one small step a week for the first ten weeks of the year. Put all of it into one table with the columns Date, What and How long, with real dates in 2027 and at most 45 minutes for a step."
+  }
+ ],
+ "claude-code-wrapped": [
+  {
+   "name": "Claude Code Wrapped",
+   "about": "Counted on your computer, not guessed.",
+   "prompt": "Make my Claude Code Wrapped 2026 from the records on this computer. Only read them, and send nothing anywhere.\n\n1. ~/.claude/history.jsonl has one line for every prompt I typed, with \"timestamp\" (in milliseconds), \"project\" and \"display\". Write a small script that counts for 2026, in my own time zone: my prompts, the days with at least one, my longest row of days, my busiest day, prompts by hour and by weekday, my latest night (before 5 in the morning), my five biggest projects by their folder name, and how often I typed please, thanks and why.\n2. ~/.claude/projects has the full sessions. Old ones are deleted, after 30 days unless I changed that. Count the tools you used most there, and say from which day these files begin.\n3. If the first line in history.jsonl is later than January, write \"since\" and that day on the cards, not \"2026\".\n\nShow me the numbers here first. Then build one file, claude-code-wrapped.html: ten full-screen cards, a click or an arrow key for the next one, huge type, strong colours, no libraries, nothing loaded from the web. Put none of my prompts on it, no file names, no keys. Then open it."
+  }
+ ],
+ "gemini-wrapped": [
+  {
+   "name": "The twelve months",
+   "about": "One line for every month, with a real detail in it.",
+   "prompt": "Look back at my 2026. Use our past chats and, if they are connected, my Gmail, my Google Calendar, my photos and my YouTube history. Write one line for each month, January to December: what that month was about, with one real detail, like a trip, a project, a ticket or a song. Say in brackets where you found it. If you find nothing for a month, write \"quiet\" and do not guess. End with a title for my year in at most five words."
+  },
+  {
+   "name": "The inbox",
+   "about": "What you booked, bought and still pay for.",
+   "prompt": "Look through my Gmail from January to December 2026 and make one table with the columns What, When and From whom. Put in it: the trips I booked, the events I had tickets for, the three shops I ordered from most, and every subscription that still sends me receipts, with the date of the last one. Only what is really in my mail. Leave out doctors, banks and everything that looks private."
+  },
+  {
+   "name": "The postcard",
+   "about": "Where you were, on the back of one card.",
+   "prompt": "Where was I in 2026? Use my Google Calendar, my photos and my mail. First make a list in the order of time: the month, the place, and one small detail. Then write the back of a postcard about it, at most 60 words, as if I sent it to an old friend on New Year's Eve. Only places you really found, and no names of children."
+  },
+  {
+   "name": "The song",
+   "about": "Your year with a chorus. Gemini sings.",
+   "prompt": "Make a song about my 2026. First find three real details of my year in our past chats and tell me which ones you took. Ask me for the style. Then create the track: a verse about how the year began, a chorus I can sing along to on New Year's Eve, and a last line about 2027. No names of real people in it."
+  },
+  {
+   "name": "The film poster",
+   "about": "Your year was a film. This is what hangs in the cinema.",
+   "prompt": "My 2026 with you was a film. Paint its poster as one upright picture. Use everything you remember about me and every chat you can still see. Choose the genre, the title and the scene from what I worked on, what I worried about and what made me laugh. Write only the title on it. Do not draw my face. Then tell me in five short lines which details of my year are hidden in the picture."
+  },
+  {
+   "name": "What you watched",
+   "about": "YouTube, honestly.",
+   "prompt": "Use my YouTube history of 2026, if it is connected. Which three things did I really learn from videos? Which rabbit hole was the deepest? Which channel was my best friend this year? One sentence each, kind but honest, with a real example. Do not guess how many hours it was, and leave out what you are not sure about."
+  },
+  {
+   "name": "Your 2027",
+   "about": "Small steps, on real days.",
+   "prompt": "Look at my 2026 and plan my 2027. Use our past chats and, if they are connected, my calendar and my mail. Choose three goals that follow from what I really worked on or kept putting off. For each goal give me one small step a week for the first ten weeks of the year. Put all of it into one table with the columns Date, What and How long, with real dates in 2027 and at most 45 minutes for a step."
+  }
+ ],
+ "copilot-wrapped": [
+  {
+   "name": "The Work Wrapped",
+   "about": "Ten cards about your year at work.",
+   "prompt": "Make my Work Wrapped 2026. Use my email, calendar, Teams chats, meetings and files from 1 January 2026 until today. Ten short cards, each with a headline, at most 30 words, and the source it comes from:\n\n1. The title of my year at work\n2. What I worked on most\n3. The result I can be proud of\n4. My busiest week\n5. The meeting that came back most often\n6. The people I worked with most\n7. A sentence I write all the time\n8. A problem I solved for somebody\n9. What changed between January and December\n10. One thing to stop in 2027\n\nDo not guess. An invitation is not a meeting I went to. If you cannot count something, leave the number out. Nothing confidential, no customers' names, nothing about anybody's health or pay."
+  },
+  {
+   "name": "The self-review",
+   "about": "Your results, each with its proof.",
+   "prompt": "Help me write my self-review for 2026. Go through my email, meetings and files month by month and list what I finished: what it was, for whom, what it changed, and a link to the mail or file that shows it. Mark what you are not sure about. Then ask me, one question at a time, for the numbers you are missing. When I have answered, write one page in plain words: five results, what I learned, my goals for 2027. No bragging and nothing invented."
+  },
+  {
+   "name": "The meetings",
+   "about": "Which ones can go in 2027?",
+   "prompt": "Look at my calendar of 2026. Which meetings came back every week or every month? Make one table with the columns Meeting, How often, How long, Called by, and What came out of it. Then name three that I could leave, shorten or turn into an email in 2027, and write a polite sentence for each that I can send to the person who called it. Do not send or change anything."
+  },
+  {
+   "name": "The loose ends",
+   "about": "What you promised and never sent.",
+   "prompt": "Search my sent email and my Teams chats since October 2026 for things I promised that look unfinished, like \"I'll send\", \"I'll check\" or \"by Friday\". Make one table with the columns What, To whom, Promised on and Link, the oldest first. Leave out everything I answered later. Do not send or change anything."
+  },
+  {
+   "name": "The thank-you notes",
+   "about": "Ten people, two sentences each.",
+   "prompt": "Who helped me in 2026? Look through my email, chats and meetings and choose ten people. For each one tell me one real thing they did for me, and write a thank-you of two sentences in the way I usually write. Drafts only: I send them myself."
+  },
+  {
+   "name": "The team awards",
+   "about": "For the first meeting of the new year.",
+   "prompt": "Hold a small award show for my team and its 2026. Use only what all of us could see: shared channels, shared files and meetings of the whole team. No private messages. Write it as an outline of nine slides. Slide 1 is the title of the show. The other eight are the awards, each in exactly this form:\n\nSlide 2: the name of the award\n- the winner\n- what they did, in at most fifteen words\nSpeaker notes: one friendly sentence to say out loud\n\nEverybody wins something. Nothing about mistakes, sick days or people who left. Nothing invented."
+  },
+  {
+   "name": "The calm January",
+   "about": "Two weeks, at most three things a day.",
+   "prompt": "Plan my first two weeks of January 2027 at work. Look at my calendar, at promises that are still open and at everything that was moved to the new year. Make one table with the columns Date, What and How long, with real dates and at most three things a day, and nothing on top of a meeting that is already there. Do not send or change anything."
+  }
  ]
 }
