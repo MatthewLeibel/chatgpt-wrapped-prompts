@@ -6,7 +6,7 @@
 
 あなたを知っている AI が作る、1年の振り返り。**ChatGPT、Claude、Gemini** で使えるプロンプト10個です。コピーするか、クリックすると文章が入力欄に入った状態で開きます。
 
-**2026年の公式 ChatGPT Wrapped はありますか？** OpenAI からの発表はありません。[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)を最後に確認したのは2026年12月25日で、載っている最新のまとめは2025年版の Your Year with ChatGPT です。ただし、ChatGPT のほうから振り返りをすすめてくることがあります。12月22日ごろから、新しいチャットを始めるとその提案が表示される人がいます。スペイン語では「Cuéntame sobre mi historial 2026 en ChatGPT」（ChatGPT での2026年の履歴を教えて）と書かれています。メキシコの [El Universal](https://www.eluniversal.com.mx/techbit/como-obtener-mi-wrapped-de-chatgpt/) と [Uno TV](https://www.unotv.com/ciencia-y-tecnologia/chatgpt-se-une-a-la-tendencia-y-saca-su-wrapped-ve-como-obtenerlo-paso-a-paso/) によると、あなたの7つの面、賞、2027年の予想、ステッカーが出てくるそうです。表示されないときは、このページのプロンプトをコピーしてください。
+**2026年の公式 ChatGPT Wrapped はありますか？** OpenAI からの発表はありません。[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)を最後に確認したのは2026年12月25日で、載っている最新のまとめは2025年版の Your Year with ChatGPT です。ただし、ChatGPT のほうから振り返りをすすめてくることがあります。12月22日ごろから、新しいチャットを始めるとその提案が表示される人がいます。スペイン語では「Cuéntame sobre mi historial 2026 en ChatGPT」（ChatGPT での2026年の履歴を教えて）と書かれています。メキシコの [El Universal](https://www.eluniversal.com.mx/techbit/como-obtener-mi-wrapped-de-chatgpt/) と [Uno TV](https://www.unotv.com/ciencia-y-tecnologia/chatgpt-se-une-a-la-tendencia-y-saca-su-wrapped-ve-como-obtenerlo-paso-a-paso/) によると、あなたの7つの面、賞、2027年の予想、ステッカーが出てくるそうです。表示されないときは、このページのプロンプトをコピーしてください。[見つけ方はこちら](https://getramenai.com/ja/chatgpt-wrapped-mikata/)。
 
 | | Prompt | できあがるもの | 開く |
 |---|---|---|---|
