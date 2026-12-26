@@ -6,7 +6,7 @@
 
 Your year in review, made by the AI that knows you. Ten prompts for **ChatGPT, Claude and Gemini**: copy one, or click and the words are already in the box.
 
-**Is there an official ChatGPT Wrapped for 2026?** Not so far. [OpenAI’s release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) name none; we looked on 24 December 2026. The last one came on 22 December 2025 and was called Your Year with ChatGPT.
+**Is there an official ChatGPT Wrapped for 2026?** OpenAI has not announced one. We last read [its release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) on 25 December 2026, and the newest recap in them is the one for 2025, called Your Year with ChatGPT. But ChatGPT may offer you a look back anyway. Since about 22 December, some people see a suggestion for it when they start a new chat. In Spanish it reads “Cuéntame sobre mi historial 2026 en ChatGPT”, tell me about my 2026 history in ChatGPT. You get seven sides of yourself, awards, a forecast for 2027 and stickers, write [El Universal](https://www.eluniversal.com.mx/techbit/como-obtener-mi-wrapped-de-chatgpt/) and [Uno TV](https://www.unotv.com/ciencia-y-tecnologia/chatgpt-se-une-a-la-tendencia-y-saca-su-wrapped-ve-como-obtenerlo-paso-a-paso/) in Mexico. If you don’t see it, copy a prompt from this page.
 
 | | Prompt | What you get | Open in |
 |---|---|---|---|
@@ -217,14 +217,17 @@ Then: [put it in your calendar](https://getramenai.com/chatgpt-to-calendar/)
 **What is the best ChatGPT Wrapped 2026 prompt?**  
 One that asks for stories, not for totals. ChatGPT remembers themes, names and projects, but it can’t count your chats. Ask it how many messages you wrote and it invents a number. So the prompts on this page ask for real things.
 
+**How do I get stickers of my year with ChatGPT?**  
+Ask for them in the ChatGPT app on your phone: “Make a sticker pack of my 2026 with you. Nine stickers, each for something we really did.” From there, [the pack goes to WhatsApp or iMessage](https://help.openai.com/en/articles/6825453-chatgpt-release-notes).
+
 **ChatGPT says it knows nothing about me. What now?**  
 Turn its memory on: Settings, Personalization, Memory. Then ask in a new chat, not in a temporary one. It [does not keep every detail](https://help.openai.com/en/articles/8590148-memory-in-chatgpt), so tell it a few highlights yourself if the cards stay thin.
 
 **It gave me code, or a file called wrapped.html. How do I open it?**  
 Paste the code into [Run ChatGPT’s code](https://getramenai.com/chatgpt-html-preview/) and the page runs at once, on a phone, too. Or save it as a file that ends in .html and open that with a double click.
 
-**What were the types in the 2025 recap?**  
-Playful names for how you used it, like [The Producer, The Navigator and The Tinkerer](https://www.androidauthority.com/chatgpt-year-end-recap-3627364/). The prompt Your type makes one that fits only you.
+**Do these prompts work in Claude and Gemini?**  
+Yes. Choose your AI at the top of the page. For the film poster, take ChatGPT or Gemini. There are also pages with prompts that fit only one of them: [Claude Wrapped](https://getramenai.com/claude-wrapped/) with its hidden view of the whole year, [Gemini Wrapped](https://getramenai.com/gemini-wrapped/) with your mail and photos, and [Copilot Wrapped](https://getramenai.com/copilot-wrapped/) for work.
 
 **Can I get my real numbers?**  
 Yes. [Drop your export here](https://getramenai.com/chatgpt-wrapped/#exact), and your browser counts every question you asked in 2026: how many, on how many days, at what hour.

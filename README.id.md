@@ -6,7 +6,7 @@
 
 Kilas balik tahunmu, dibuat oleh AI yang mengenalmu. Sepuluh prompt untuk **ChatGPT, Claude, dan Gemini**: salin satu, atau klik dan teksnya sudah ada di kotak.
 
-**Apakah ada ChatGPT Wrapped resmi untuk 2026?** Sejauh ini belum. [Catatan rilis OpenAI](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) tidak menyebutkannya; kami memeriksanya pada 24 Desember 2026. Yang terakhir keluar pada 22 Desember 2025 dan bernama Your Year with ChatGPT.
+**Apakah ada ChatGPT Wrapped resmi untuk 2026?** OpenAI belum mengumumkannya. Terakhir kali kami membaca [catatan rilisnya](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) pada 25 Desember 2026, dan rangkuman terbaru di sana adalah untuk 2025, Your Year with ChatGPT. Tapi ChatGPT mungkin tetap menawarkannya. Sejak sekitar 22 Desember, sebagian orang melihat saran itu saat memulai chat baru. Dalam bahasa Spanyol bunyinya “Cuéntame sobre mi historial 2026 en ChatGPT”, ceritakan riwayat 2026-ku di ChatGPT. Isinya tujuh sisi dirimu, penghargaan, ramalan untuk 2027, dan stiker, tulis [El Universal](https://www.eluniversal.com.mx/techbit/como-obtener-mi-wrapped-de-chatgpt/) dan [Uno TV](https://www.unotv.com/ciencia-y-tecnologia/chatgpt-se-une-a-la-tendencia-y-saca-su-wrapped-ve-como-obtenerlo-paso-a-paso/) di Meksiko. Kalau tidak muncul, salin prompt dari halaman ini.
 
 | | Prompt | Yang kamu dapat | Buka di |
 |---|---|---|---|
@@ -46,7 +46,7 @@ kita. Kalau ada yang tidak kamu tahu, lewati kartu itu.
 ```
 
 Buka di: [ChatGPT](https://chatgpt.com/?q=Lihat%20kembali%20tahun%202026-ku%20bersamamu.%20Gunakan%20semua%20yang%20kamu%20ingat%20tentang%20aku%20dan%20setiap%20chat%20yang%20masih%20bisa%20kamu%20lihat.%20Tulis%20ChatGPT%20Wrapped-ku%20sebagai%20delapan%20kartu%20singkat%2C%20masing-masing%20dengan%20judul%20dan%20paling%20banyak%2025%20kata%3A%0A%0A1.%20Judul%20tahunku%0A2.%20Lima%20hal%20yang%20paling%20sering%20kutanyakan%2C%20berurutan%0A3.%20Pertanyaan%20atau%20proyek%20yang%20terus%20kembali%0A4.%20Sesuatu%20yang%20sekarang%20lebih%20kukuasai%0A5.%20Hal%20paling%20aneh%20yang%20kutanyakan%0A6.%20Cara%20aku%20bicara%20denganmu%2C%20jujur%20saja%0A7.%20Tahunku%20dalam%20tiga%20kata%0A8.%20Satu%20hal%20untuk%20dicoba%20di%202027%0A%0APakai%20detail%20nyata%20dari%20chat%20kita.%20Jangan%20mengarang%20angka%2C%20kamu%20tidak%20bisa%20menghitung%20chat%20kita.%20Kalau%20ada%20yang%20tidak%20kamu%20tahu%2C%20lewati%20kartu%20itu.) · [Claude](https://claude.ai/new?q=Lihat%20kembali%20tahun%202026-ku%20bersamamu.%20Gunakan%20semua%20yang%20kamu%20ingat%20tentang%20aku%20dan%20setiap%20chat%20yang%20masih%20bisa%20kamu%20lihat.%20Tulis%20ChatGPT%20Wrapped-ku%20sebagai%20delapan%20kartu%20singkat%2C%20masing-masing%20dengan%20judul%20dan%20paling%20banyak%2025%20kata%3A%0A%0A1.%20Judul%20tahunku%0A2.%20Lima%20hal%20yang%20paling%20sering%20kutanyakan%2C%20berurutan%0A3.%20Pertanyaan%20atau%20proyek%20yang%20terus%20kembali%0A4.%20Sesuatu%20yang%20sekarang%20lebih%20kukuasai%0A5.%20Hal%20paling%20aneh%20yang%20kutanyakan%0A6.%20Cara%20aku%20bicara%20denganmu%2C%20jujur%20saja%0A7.%20Tahunku%20dalam%20tiga%20kata%0A8.%20Satu%20hal%20untuk%20dicoba%20di%202027%0A%0APakai%20detail%20nyata%20dari%20chat%20kita.%20Jangan%20mengarang%20angka%2C%20kamu%20tidak%20bisa%20menghitung%20chat%20kita.%20Kalau%20ada%20yang%20tidak%20kamu%20tahu%2C%20lewati%20kartu%20itu.)  
-Lalu: [simpan kartunya sebagai PDF](https://getramenai.com/chatgpt-to-pdf/)
+Lalu: [simpan kartunya sebagai PDF](https://getramenai.com/id/chatgpt-ke-pdf/)
 
 ## 2. Poster
 
@@ -150,7 +150,7 @@ dengan pidato yang akan kusampaikan, paling banyak 60 kata. Jangan mengarang ang
 ```
 
 Buka di: [ChatGPT](https://chatgpt.com/?q=Adakan%20malam%20penghargaan%20untuk%20tahun%202026-ku%20bersamamu.%20Gunakan%20semua%20yang%20kamu%20ingat%20tentang%20aku%20dan%20setiap%20chat%20yang%20masih%20bisa%20kamu%20lihat.%20Berikan%20delapan%20penghargaan.%20Masing-masing%20punya%20nama%20yang%20kamu%20karang%2C%20satu%20pemenang%2C%20dan%20satu%20kalimat%20dari%20juri.%20Pemenangnya%20nyata%3A%20sebuah%20chat%2C%20pertanyaan%2C%20kebiasaan%2C%20atau%20rencanaku.%20Satu%20penghargaan%20untuk%20masalah%20paling%20bandel%2C%20satu%20untuk%20ide%20terburuk%2C%20satu%20untuk%20kebangkitan%20terbaik.%20Tutup%20dengan%20pidato%20yang%20akan%20kusampaikan%2C%20paling%20banyak%2060%20kata.%20Jangan%20mengarang%20angka.) · [Claude](https://claude.ai/new?q=Adakan%20malam%20penghargaan%20untuk%20tahun%202026-ku%20bersamamu.%20Gunakan%20semua%20yang%20kamu%20ingat%20tentang%20aku%20dan%20setiap%20chat%20yang%20masih%20bisa%20kamu%20lihat.%20Berikan%20delapan%20penghargaan.%20Masing-masing%20punya%20nama%20yang%20kamu%20karang%2C%20satu%20pemenang%2C%20dan%20satu%20kalimat%20dari%20juri.%20Pemenangnya%20nyata%3A%20sebuah%20chat%2C%20pertanyaan%2C%20kebiasaan%2C%20atau%20rencanaku.%20Satu%20penghargaan%20untuk%20masalah%20paling%20bandel%2C%20satu%20untuk%20ide%20terburuk%2C%20satu%20untuk%20kebangkitan%20terbaik.%20Tutup%20dengan%20pidato%20yang%20akan%20kusampaikan%2C%20paling%20banyak%2060%20kata.%20Jangan%20mengarang%20angka.)  
-Lalu: [cetak sertifikatnya](https://getramenai.com/chatgpt-to-pdf/)
+Lalu: [cetak sertifikatnya](https://getramenai.com/id/chatgpt-ke-pdf/)
 
 ## 7. Roasting
 
@@ -196,7 +196,7 @@ kuperbaiki, dan tujuanku untuk 2027. Kata-kata sederhana, tanpa menyombong, tanp
 ```
 
 Buka di: [ChatGPT](https://chatgpt.com/?q=Bantu%20aku%20menulis%20evaluasi%20tahunanku%20untuk%20pekerjaan.%20Pertama%2C%20daftarkan%20pekerjaan%20yang%20kamu%20ingat%20pernah%20kamu%20bantu%20di%202026%3A%20apa%20yang%20kuselesaikan%2C%20untuk%20apa%2C%20dan%20apa%20yang%20kupelajari.%20Lalu%20tanyakan%20kepadaku%2C%20satu%20per%20satu%2C%20nama%20dan%20angka%20yang%20belum%20kamu%20punya.%20Setelah%20lengkap%2C%20tulis%20satu%20halaman%3A%20ringkasan%20singkat%2C%20lima%20hasil%20dengan%20angka%2C%20apa%20yang%20ingin%20kuperbaiki%2C%20dan%20tujuanku%20untuk%202027.%20Kata-kata%20sederhana%2C%20tanpa%20menyombong%2C%20tanpa%20karangan.) · [Claude](https://claude.ai/new?q=Bantu%20aku%20menulis%20evaluasi%20tahunanku%20untuk%20pekerjaan.%20Pertama%2C%20daftarkan%20pekerjaan%20yang%20kamu%20ingat%20pernah%20kamu%20bantu%20di%202026%3A%20apa%20yang%20kuselesaikan%2C%20untuk%20apa%2C%20dan%20apa%20yang%20kupelajari.%20Lalu%20tanyakan%20kepadaku%2C%20satu%20per%20satu%2C%20nama%20dan%20angka%20yang%20belum%20kamu%20punya.%20Setelah%20lengkap%2C%20tulis%20satu%20halaman%3A%20ringkasan%20singkat%2C%20lima%20hasil%20dengan%20angka%2C%20apa%20yang%20ingin%20kuperbaiki%2C%20dan%20tujuanku%20untuk%202027.%20Kata-kata%20sederhana%2C%20tanpa%20menyombong%2C%20tanpa%20karangan.)  
-Lalu: [simpan sebagai file Word](https://getramenai.com/chatgpt-to-word/)
+Lalu: [simpan sebagai file Word](https://getramenai.com/id/chatgpt-ke-word/)
 
 ## 10. 2027-mu
 
@@ -225,14 +225,17 @@ Lalu: [masukkan ke kalendermu](https://getramenai.com/chatgpt-to-calendar/)
 **Apa prompt terbaik untuk ChatGPT Wrapped 2026?**  
 Yang meminta cerita, bukan jumlah. ChatGPT ingat tema, nama, dan proyek, tetapi tidak bisa menghitung chat-mu. Tanyakan berapa pesan yang kamu tulis, dan ia akan mengarang angka. Karena itu prompt di halaman ini meminta hal-hal nyata.
 
+**Bagaimana cara membuat stiker dari tahunku bersama ChatGPT?**  
+Minta di aplikasi ChatGPT di HP-mu: “Buatkan paket stiker dari 2026-ku bersamamu. Sembilan stiker, masing-masing tentang hal yang benar-benar kita lakukan.” Dari sana, [paketnya bisa masuk ke WhatsApp atau iMessage](https://help.openai.com/en/articles/6825453-chatgpt-release-notes).
+
 **ChatGPT bilang ia tidak tahu apa-apa tentang aku. Lalu bagaimana?**  
 Nyalakan memorinya: Pengaturan, Personalisasi, Memori. Lalu tanyakan di chat baru, bukan di chat sementara. ChatGPT [tidak menyimpan setiap detail](https://help.openai.com/en/articles/8590148-memory-in-chatgpt), jadi kalau kartunya tipis, ceritakan sendiri beberapa momen penting.
 
 **Aku dapat kode, atau file bernama wrapped.html. Bagaimana membukanya?**  
 Tempel kodenya di [alat kami (bahasa Inggris)](https://getramenai.com/chatgpt-html-preview/) dan halamannya langsung jalan, di ponsel pun bisa. Atau simpan sebagai file berakhiran .html lalu buka dengan klik dua kali.
 
-**Apa saja tipe di kilas balik 2025?**  
-Nama-nama lucu untuk caramu memakainya, seperti [The Producer, The Navigator, dan The Tinkerer](https://www.androidauthority.com/chatgpt-year-end-recap-3627364/). Prompt “Tipemu” membuat satu yang hanya cocok untukmu.
+**Apakah prompt ini berfungsi di Claude dan Gemini?**  
+Ya. Pilih AI-mu di bagian atas halaman. Untuk poster film, pakai ChatGPT atau Gemini. Claude juga punya kilas balik setahun penuh: Settings, lalu Wellbeing, lalu Reflect, dan “past year” di menu atas. Dalam bahasa Inggris ada halaman dengan prompt khusus satu AI: [Claude Wrapped](https://getramenai.com/claude-wrapped/), [Gemini Wrapped](https://getramenai.com/gemini-wrapped/) dengan email dan fotomu, dan [Copilot Wrapped](https://getramenai.com/copilot-wrapped/) untuk pekerjaan.
 
 **Bisakah aku mendapat angka asliku?**  
 Bisa. [Seret file ekspormu ke sini](https://getramenai.com/chatgpt-wrapped/#exact) (halaman berbahasa Inggris), dan browsermu menghitung setiap pertanyaan yang kamu ajukan di 2026: berapa banyak, di berapa hari, jam berapa.

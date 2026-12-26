@@ -6,7 +6,7 @@
 
 Yılının özeti, seni tanıyan yapay zekâdan. **ChatGPT, Claude ve Gemini** için on prompt: birini kopyala ya da tıkla, metin kutuda hazır olsun.
 
-**2026 için resmî bir ChatGPT Wrapped var mı?** Şimdilik yok. [OpenAI’ın sürüm notlarında](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) adı geçmiyor; 24 Aralık 2026’da baktık. Sonuncusu 22 Aralık 2025’te çıktı ve adı Your Year with ChatGPT idi.
+**2026 için resmî bir ChatGPT Wrapped var mı?** OpenAI bir tane duyurmadı. [Sürüm notlarını](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) en son 25 Aralık 2026’da okuduk; oradaki en yeni özet 2025 yılınınki, adı Your Year with ChatGPT. Ama ChatGPT sana yine de bir özet önerebilir. Yaklaşık 22 Aralık’tan beri bazı kişiler yeni bir sohbet açınca böyle bir öneri görüyor. İspanyolcası “Cuéntame sobre mi historial 2026 en ChatGPT”, bana ChatGPT’deki 2026 geçmişimi anlat. İçinde yedi farklı yönün, ödüller, 2027 için bir tahmin ve çıkartmalar var; Meksika’dan [El Universal](https://www.eluniversal.com.mx/techbit/como-obtener-mi-wrapped-de-chatgpt/) ve [Uno TV](https://www.unotv.com/ciencia-y-tecnologia/chatgpt-se-une-a-la-tendencia-y-saca-su-wrapped-ve-como-obtenerlo-paso-a-paso/) böyle yazıyor. Sana çıkmazsa bu sayfadan bir prompt kopyala.
 
 | | Prompt | Ne elde edersin | Şurada aç |
 |---|---|---|---|
@@ -46,7 +46,7 @@ bilmiyorsan o kartı atla.
 ```
 
 Şurada aç: [ChatGPT](https://chatgpt.com/?q=Seninle%20ge%C3%A7en%202026%20y%C4%B1l%C4%B1ma%20d%C3%B6n%C3%BCp%20bak.%20Hakk%C4%B1mda%20hat%C4%B1rlad%C4%B1%C4%9F%C4%B1n%20her%20%C5%9Feyi%20ve%20h%C3%A2l%C3%A2%20g%C3%B6rebildi%C4%9Fin%20t%C3%BCm%20sohbetleri%20kullan.%20ChatGPT%20Wrapped%E2%80%99%C4%B1m%C4%B1%20sekiz%20k%C4%B1sa%20kart%20olarak%20yaz%3B%20her%20kartta%20bir%20ba%C5%9Fl%C4%B1k%20ve%20en%20fazla%2025%20kelime%20olsun%3A%0A%0A1.%20Y%C4%B1l%C4%B1m%C4%B1n%20ba%C5%9Fl%C4%B1%C4%9F%C4%B1%0A2.%20En%20%C3%A7ok%20sordu%C4%9Fum%20be%C5%9F%20%C5%9Fey%2C%20s%C4%B1rayla%0A3.%20S%C3%BCrekli%20geri%20d%C3%B6nd%C3%BC%C4%9F%C3%BCm%20soru%20veya%20proje%0A4.%20Art%C4%B1k%20daha%20iyi%20yapt%C4%B1%C4%9F%C4%B1m%20bir%20%C5%9Fey%0A5.%20Sordu%C4%9Fum%20en%20tuhaf%20%C5%9Fey%0A6.%20Seninle%20nas%C4%B1l%20konu%C5%9Ftu%C4%9Fum%2C%20d%C3%BCr%C3%BCst%C3%A7e%0A7.%20%C3%9C%C3%A7%20kelimeyle%20y%C4%B1l%C4%B1m%0A8.%202027%E2%80%99de%20denemem%20gereken%20bir%20%C5%9Fey%0A%0ASohbetlerimizden%20ger%C3%A7ek%20ayr%C4%B1nt%C4%B1lar%20kullan.%20Say%C4%B1%20uydurma%2C%20sohbetlerimizi%20sayamazs%C4%B1n.%20Bir%20%C5%9Feyi%20bilmiyorsan%20o%20kart%C4%B1%20atla.) · [Claude](https://claude.ai/new?q=Seninle%20ge%C3%A7en%202026%20y%C4%B1l%C4%B1ma%20d%C3%B6n%C3%BCp%20bak.%20Hakk%C4%B1mda%20hat%C4%B1rlad%C4%B1%C4%9F%C4%B1n%20her%20%C5%9Feyi%20ve%20h%C3%A2l%C3%A2%20g%C3%B6rebildi%C4%9Fin%20t%C3%BCm%20sohbetleri%20kullan.%20ChatGPT%20Wrapped%E2%80%99%C4%B1m%C4%B1%20sekiz%20k%C4%B1sa%20kart%20olarak%20yaz%3B%20her%20kartta%20bir%20ba%C5%9Fl%C4%B1k%20ve%20en%20fazla%2025%20kelime%20olsun%3A%0A%0A1.%20Y%C4%B1l%C4%B1m%C4%B1n%20ba%C5%9Fl%C4%B1%C4%9F%C4%B1%0A2.%20En%20%C3%A7ok%20sordu%C4%9Fum%20be%C5%9F%20%C5%9Fey%2C%20s%C4%B1rayla%0A3.%20S%C3%BCrekli%20geri%20d%C3%B6nd%C3%BC%C4%9F%C3%BCm%20soru%20veya%20proje%0A4.%20Art%C4%B1k%20daha%20iyi%20yapt%C4%B1%C4%9F%C4%B1m%20bir%20%C5%9Fey%0A5.%20Sordu%C4%9Fum%20en%20tuhaf%20%C5%9Fey%0A6.%20Seninle%20nas%C4%B1l%20konu%C5%9Ftu%C4%9Fum%2C%20d%C3%BCr%C3%BCst%C3%A7e%0A7.%20%C3%9C%C3%A7%20kelimeyle%20y%C4%B1l%C4%B1m%0A8.%202027%E2%80%99de%20denemem%20gereken%20bir%20%C5%9Fey%0A%0ASohbetlerimizden%20ger%C3%A7ek%20ayr%C4%B1nt%C4%B1lar%20kullan.%20Say%C4%B1%20uydurma%2C%20sohbetlerimizi%20sayamazs%C4%B1n.%20Bir%20%C5%9Feyi%20bilmiyorsan%20o%20kart%C4%B1%20atla.)  
-Sonra: [kartları PDF olarak kaydet](https://getramenai.com/chatgpt-to-pdf/)
+Sonra: [kartları PDF olarak kaydet](https://getramenai.com/tr/chatgpt-pdf/)
 
 ## 2. Poster
 
@@ -148,7 +148,7 @@ kelime. Sayı uydurma.
 ```
 
 Şurada aç: [ChatGPT](https://chatgpt.com/?q=Seninle%20ge%C3%A7en%202026%20y%C4%B1l%C4%B1m%20i%C3%A7in%20bir%20%C3%B6d%C3%BCl%20t%C3%B6reni%20d%C3%BCzenle.%20Hakk%C4%B1mda%20hat%C4%B1rlad%C4%B1%C4%9F%C4%B1n%20her%20%C5%9Feyi%20ve%20h%C3%A2l%C3%A2%20g%C3%B6rebildi%C4%9Fin%20t%C3%BCm%20sohbetleri%20kullan.%20Sekiz%20%C3%B6d%C3%BCl%20ver.%20Her%20birinin%20senin%20uydurdu%C4%9Fun%20bir%20ad%C4%B1%2C%20bir%20kazanan%C4%B1%20ve%20j%C3%BCriden%20bir%20c%C3%BCmlesi%20olsun.%20Kazananlar%20ger%C3%A7ek%20olsun%3A%20bir%20sohbet%2C%20bir%20soru%2C%20bir%20al%C4%B1%C5%9Fkanl%C4%B1%C4%9F%C4%B1m%20veya%20bir%20plan%C4%B1m.%20Bir%20%C3%B6d%C3%BCl%20en%20inat%C3%A7%C4%B1%20soruna%2C%20bir%20%C3%B6d%C3%BCl%20en%20k%C3%B6t%C3%BC%20fikre%2C%20bir%20%C3%B6d%C3%BCl%20en%20iyi%20geri%20d%C3%B6n%C3%BC%C5%9Fe%20gitsin.%20Sonunda%20yapaca%C4%9F%C4%B1m%20te%C5%9Fekk%C3%BCr%20konu%C5%9Fmas%C4%B1n%C4%B1%20yaz%2C%20en%20fazla%2060%20kelime.%20Say%C4%B1%20uydurma.) · [Claude](https://claude.ai/new?q=Seninle%20ge%C3%A7en%202026%20y%C4%B1l%C4%B1m%20i%C3%A7in%20bir%20%C3%B6d%C3%BCl%20t%C3%B6reni%20d%C3%BCzenle.%20Hakk%C4%B1mda%20hat%C4%B1rlad%C4%B1%C4%9F%C4%B1n%20her%20%C5%9Feyi%20ve%20h%C3%A2l%C3%A2%20g%C3%B6rebildi%C4%9Fin%20t%C3%BCm%20sohbetleri%20kullan.%20Sekiz%20%C3%B6d%C3%BCl%20ver.%20Her%20birinin%20senin%20uydurdu%C4%9Fun%20bir%20ad%C4%B1%2C%20bir%20kazanan%C4%B1%20ve%20j%C3%BCriden%20bir%20c%C3%BCmlesi%20olsun.%20Kazananlar%20ger%C3%A7ek%20olsun%3A%20bir%20sohbet%2C%20bir%20soru%2C%20bir%20al%C4%B1%C5%9Fkanl%C4%B1%C4%9F%C4%B1m%20veya%20bir%20plan%C4%B1m.%20Bir%20%C3%B6d%C3%BCl%20en%20inat%C3%A7%C4%B1%20soruna%2C%20bir%20%C3%B6d%C3%BCl%20en%20k%C3%B6t%C3%BC%20fikre%2C%20bir%20%C3%B6d%C3%BCl%20en%20iyi%20geri%20d%C3%B6n%C3%BC%C5%9Fe%20gitsin.%20Sonunda%20yapaca%C4%9F%C4%B1m%20te%C5%9Fekk%C3%BCr%20konu%C5%9Fmas%C4%B1n%C4%B1%20yaz%2C%20en%20fazla%2060%20kelime.%20Say%C4%B1%20uydurma.)  
-Sonra: [belgeyi yazdır](https://getramenai.com/chatgpt-to-pdf/)
+Sonra: [belgeyi yazdır](https://getramenai.com/tr/chatgpt-pdf/)
 
 ## 7. Roast
 
@@ -192,7 +192,7 @@ kullan; övünme de uydurma da olmasın.
 ```
 
 Şurada aç: [ChatGPT](https://chatgpt.com/?q=%C4%B0%C5%9F%20i%C3%A7in%20y%C4%B1ll%C4%B1k%20de%C4%9Ferlendirmemi%20yazmama%20yard%C4%B1m%20et.%20%C3%96nce%202026%E2%80%99da%20bana%20yard%C4%B1m%20etti%C4%9Fini%20hat%C4%B1rlad%C4%B1%C4%9F%C4%B1n%20i%C5%9Fleri%20listele%3A%20neyi%20bitirdim%2C%20ne%20i%C5%9Fe%20yarad%C4%B1%20ve%20ne%20%C3%B6%C4%9Frendim.%20Sonra%20eksik%20olan%20adlar%C4%B1%20ve%20say%C4%B1lar%C4%B1%20bana%20tek%20tek%20sor.%20Hepsi%20tamam%20olunca%20bir%20sayfa%20yaz%3A%20k%C4%B1sa%20bir%20%C3%B6zet%2C%20say%C4%B1larla%20be%C5%9F%20sonu%C3%A7%2C%20neyi%20daha%20iyi%20yapmak%20istedi%C4%9Fim%20ve%202027%20hedeflerim.%20Sade%20kelimeler%20kullan%3B%20%C3%B6v%C3%BCnme%20de%20uydurma%20da%20olmas%C4%B1n.) · [Claude](https://claude.ai/new?q=%C4%B0%C5%9F%20i%C3%A7in%20y%C4%B1ll%C4%B1k%20de%C4%9Ferlendirmemi%20yazmama%20yard%C4%B1m%20et.%20%C3%96nce%202026%E2%80%99da%20bana%20yard%C4%B1m%20etti%C4%9Fini%20hat%C4%B1rlad%C4%B1%C4%9F%C4%B1n%20i%C5%9Fleri%20listele%3A%20neyi%20bitirdim%2C%20ne%20i%C5%9Fe%20yarad%C4%B1%20ve%20ne%20%C3%B6%C4%9Frendim.%20Sonra%20eksik%20olan%20adlar%C4%B1%20ve%20say%C4%B1lar%C4%B1%20bana%20tek%20tek%20sor.%20Hepsi%20tamam%20olunca%20bir%20sayfa%20yaz%3A%20k%C4%B1sa%20bir%20%C3%B6zet%2C%20say%C4%B1larla%20be%C5%9F%20sonu%C3%A7%2C%20neyi%20daha%20iyi%20yapmak%20istedi%C4%9Fim%20ve%202027%20hedeflerim.%20Sade%20kelimeler%20kullan%3B%20%C3%B6v%C3%BCnme%20de%20uydurma%20da%20olmas%C4%B1n.)  
-Sonra: [Word dosyası olarak kaydet](https://getramenai.com/chatgpt-to-word/)
+Sonra: [Word dosyası olarak kaydet](https://getramenai.com/tr/chatgpt-word-dosyasi/)
 
 ## 10. Senin 2027’n
 
@@ -220,14 +220,17 @@ Sonra: [takvimine ekle](https://getramenai.com/chatgpt-to-calendar/)
 **ChatGPT Wrapped 2026 için en iyi prompt hangisi?**  
 Toplam değil, hikâye isteyen. ChatGPT konuları, adları ve projeleri hatırlar ama sohbetlerini sayamaz. Kaç mesaj yazdığını sorarsan bir sayı uydurur. Bu yüzden bu sayfadaki promptlar gerçek şeyler ister.
 
+**ChatGPT ile geçen yılımın çıkartmalarını nasıl yaparım?**  
+Telefonundaki ChatGPT uygulamasında iste: “Seninle geçen 2026 yılımdan bir çıkartma paketi yap. Dokuz çıkartma, her biri gerçekten yaptığımız bir şey için.” Oradan [paket WhatsApp’a ya da iMessage’a geçer](https://help.openai.com/en/articles/6825453-chatgpt-release-notes).
+
 **ChatGPT hakkımda hiçbir şey bilmediğini söylüyor. Ne yapmalıyım?**  
 Belleğini aç: Ayarlar, Kişiselleştirme, Bellek. Sonra geçici sohbette değil, yeni bir sohbette sor. ChatGPT [her ayrıntıyı saklamaz](https://help.openai.com/en/articles/8590148-memory-in-chatgpt); kartlar zayıf kalırsa ona yılının birkaç önemli anını sen anlat.
 
 **Bana kod ya da wrapped.html adlı bir dosya verdi. Nasıl açarım?**  
 Kodu [aracımıza (İngilizce)](https://getramenai.com/chatgpt-html-preview/) yapıştır, sayfa hemen çalışır, telefonda bile. Ya da .html ile biten bir dosya olarak kaydedip çift tıklayarak aç.
 
-**2025 özetindeki tipler hangileriydi?**  
-Onu kullanma biçimine verilen eğlenceli adlar, örneğin [The Producer, The Navigator ve The Tinkerer](https://www.androidauthority.com/chatgpt-year-end-recap-3627364/). “Senin tipin” promptu yalnızca sana uyan bir tane yapar.
+**Bu promptlar Claude ve Gemini’de de çalışır mı?**  
+Evet. Sayfanın üstünde yapay zekânı seç. Film afişi için ChatGPT veya Gemini kullan. Claude’un bütün yılı gösteren kendi özeti de var: Settings, sonra Wellbeing, sonra Reflect, üstteki menüde de “past year”. Tek bir yapay zekâ için promptlar İngilizce sayfalarda: [Claude Wrapped](https://getramenai.com/claude-wrapped/), postan ve fotoğraflarınla [Gemini Wrapped](https://getramenai.com/gemini-wrapped/) ve iş için [Copilot Wrapped](https://getramenai.com/copilot-wrapped/).
 
 **Gerçek sayılarımı alabilir miyim?**  
 Evet. [Dışa aktardığın dosyayı buraya bırak](https://getramenai.com/chatgpt-wrapped/#exact) (İngilizce sayfa); tarayıcın 2026’da sorduğun her soruyu sayar: kaç tane, kaç günde, saat kaçta.

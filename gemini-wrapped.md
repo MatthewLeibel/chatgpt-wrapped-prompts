@@ -108,7 +108,7 @@ Then: [put it in your calendar](https://getramenai.com/chatgpt-to-calendar/)
 ## Questions
 
 **Is there an official Gemini Wrapped for 2026?**  
-We found none; we looked on 24 December 2026. Google looks back in other places: [YouTube has its Recap](https://blog.youtube/news-and-events/youtube-recap-2026/), and [Google Photos has one, too](https://www.androidcentral.com/apps-software/had-a-memorable-year-google-photos-recap-2026-rolls-out-with-your-best-moments). Look at the one from YouTube before the year ends.
+We found none; we looked on 25 December 2026. Google looks back in other places: [YouTube has its Recap](https://blog.youtube/news-and-events/youtube-recap-2026/), and [Google Photos has one, too](https://www.androidcentral.com/apps-software/had-a-memorable-year-google-photos-recap-2026-rolls-out-with-your-best-moments). Look at the one from YouTube before the year ends.
 
 **Gemini finds nothing in my mail. What now?**  
 Gmail has to be connected: Settings, Personal Intelligence, Connected Apps. You need a personal Google account, and [it isn’t there in every country](https://support.google.com/gemini/answer/16598406?hl=en). Then ask in a normal chat, not in a temporary one.
@@ -123,7 +123,7 @@ Yes. It writes the words, sings them and paints a cover. Google asks you to be 1
 No, it guesses. Your export has every one of them. [We show you the way](https://getramenai.com/chatgpt-wrapped/#exact), and the counting happens in your browser.
 
 **Who sees my answers?**  
-Google, which has your mail and your chats already. This page sends nothing to us. Read your cards before you share them: they can hold names, places and worries.
+Google, which has your mail and your chats already. They never come to us. Read your cards before you share them: they can hold names, places and worries.
 
 ---
 

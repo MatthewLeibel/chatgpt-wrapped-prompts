@@ -6,7 +6,7 @@
 
 Je jaaroverzicht, gemaakt door de AI die je kent. Tien prompts voor **ChatGPT, Claude en Gemini**: kopieer er een, of klik en de tekst staat al in het vak.
 
-**Is er een officiële ChatGPT Wrapped voor 2026?** Tot nu toe niet. De [release notes van OpenAI](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) noemen er geen; we keken op 24 december 2026. De laatste kwam op 22 december 2025 en heette Your Year with ChatGPT.
+**Is er een officiële ChatGPT Wrapped voor 2026?** OpenAI heeft er geen aangekondigd. We lazen [de release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) voor het laatst op 25 december 2026, en het nieuwste jaaroverzicht daarin is dat van 2025, Your Year with ChatGPT. Maar misschien biedt ChatGPT je er toch een aan. Sinds ongeveer 22 december zien sommige mensen een suggestie als ze een nieuwe chat beginnen. In het Spaans staat er “Cuéntame sobre mi historial 2026 en ChatGPT”, vertel me over mijn geschiedenis van 2026 in ChatGPT. Je krijgt zeven kanten van jezelf, prijzen, een voorspelling voor 2027 en stickers, schrijven [El Universal](https://www.eluniversal.com.mx/techbit/como-obtener-mi-wrapped-de-chatgpt/) en [Uno TV](https://www.unotv.com/ciencia-y-tecnologia/chatgpt-se-une-a-la-tendencia-y-saca-su-wrapped-ve-como-obtenerlo-paso-a-paso/) in Mexico. Zie je die suggestie niet, kopieer dan een prompt van deze pagina.
 
 | | Prompt | Wat je krijgt | Open in |
 |---|---|---|---|
@@ -46,7 +46,7 @@ Weet je iets niet, laat die kaart dan weg.
 ```
 
 Open in: [ChatGPT](https://chatgpt.com/?q=Kijk%20terug%20op%20mijn%202026%20met%20jou.%20Gebruik%20alles%20wat%20je%20over%20mij%20onthoudt%20en%20elke%20chat%20die%20je%20nog%20kunt%20zien.%20Schrijf%20mijn%20ChatGPT%20Wrapped%20als%20acht%20korte%20kaarten%2C%20elk%20met%20een%20kop%20en%20hoogstens%2025%20woorden%3A%0A%0A1.%20De%20titel%20van%20mijn%20jaar%0A2.%20De%20vijf%20dingen%20waar%20ik%20het%20meest%20naar%20vroeg%2C%20op%20volgorde%0A3.%20De%20vraag%20of%20het%20project%20waar%20ik%20steeds%20op%20terugkwam%0A4.%20Iets%20waar%20ik%20beter%20in%20ben%20geworden%0A5.%20Het%20vreemdste%20wat%20ik%20vroeg%0A6.%20Hoe%20ik%20tegen%20je%20praat%2C%20eerlijk%0A7.%20Mijn%20jaar%20in%20drie%20woorden%0A8.%20E%C3%A9n%20ding%20om%20in%202027%20te%20proberen%0A%0AGebruik%20echte%20details%20uit%20onze%20chats.%20Verzin%20geen%20cijfers%2C%20je%20kunt%20onze%20chats%20niet%20tellen.%20Weet%20je%20iets%20niet%2C%20laat%20die%20kaart%20dan%20weg.) · [Claude](https://claude.ai/new?q=Kijk%20terug%20op%20mijn%202026%20met%20jou.%20Gebruik%20alles%20wat%20je%20over%20mij%20onthoudt%20en%20elke%20chat%20die%20je%20nog%20kunt%20zien.%20Schrijf%20mijn%20ChatGPT%20Wrapped%20als%20acht%20korte%20kaarten%2C%20elk%20met%20een%20kop%20en%20hoogstens%2025%20woorden%3A%0A%0A1.%20De%20titel%20van%20mijn%20jaar%0A2.%20De%20vijf%20dingen%20waar%20ik%20het%20meest%20naar%20vroeg%2C%20op%20volgorde%0A3.%20De%20vraag%20of%20het%20project%20waar%20ik%20steeds%20op%20terugkwam%0A4.%20Iets%20waar%20ik%20beter%20in%20ben%20geworden%0A5.%20Het%20vreemdste%20wat%20ik%20vroeg%0A6.%20Hoe%20ik%20tegen%20je%20praat%2C%20eerlijk%0A7.%20Mijn%20jaar%20in%20drie%20woorden%0A8.%20E%C3%A9n%20ding%20om%20in%202027%20te%20proberen%0A%0AGebruik%20echte%20details%20uit%20onze%20chats.%20Verzin%20geen%20cijfers%2C%20je%20kunt%20onze%20chats%20niet%20tellen.%20Weet%20je%20iets%20niet%2C%20laat%20die%20kaart%20dan%20weg.)  
-Daarna: [bewaar de kaarten als pdf](https://getramenai.com/chatgpt-to-pdf/)
+Daarna: [bewaar de kaarten als pdf](https://getramenai.com/nl/chatgpt-naar-pdf/)
 
 ## 2. De poster
 
@@ -148,7 +148,7 @@ hoogstens 60 woorden. Verzin geen cijfers.
 ```
 
 Open in: [ChatGPT](https://chatgpt.com/?q=Houd%20een%20prijsuitreiking%20voor%20mijn%202026%20met%20jou.%20Gebruik%20alles%20wat%20je%20over%20mij%20onthoudt%20en%20elke%20chat%20die%20je%20nog%20kunt%20zien.%20Reik%20acht%20prijzen%20uit.%20Elke%20prijs%20heeft%20een%20naam%20die%20jij%20verzint%2C%20een%20winnaar%20en%20%C3%A9%C3%A9n%20zin%20van%20de%20jury.%20De%20winnaars%20zijn%20echt%3A%20een%20chat%2C%20een%20vraag%2C%20een%20gewoonte%20of%20een%20plan%20van%20mij.%20E%C3%A9n%20prijs%20is%20voor%20het%20hardnekkigste%20probleem%2C%20%C3%A9%C3%A9n%20voor%20het%20slechtste%20idee%2C%20%C3%A9%C3%A9n%20voor%20de%20beste%20comeback.%20Sluit%20af%20met%20de%20toespraak%20die%20ik%20zou%20houden%2C%20in%20hoogstens%2060%20woorden.%20Verzin%20geen%20cijfers.) · [Claude](https://claude.ai/new?q=Houd%20een%20prijsuitreiking%20voor%20mijn%202026%20met%20jou.%20Gebruik%20alles%20wat%20je%20over%20mij%20onthoudt%20en%20elke%20chat%20die%20je%20nog%20kunt%20zien.%20Reik%20acht%20prijzen%20uit.%20Elke%20prijs%20heeft%20een%20naam%20die%20jij%20verzint%2C%20een%20winnaar%20en%20%C3%A9%C3%A9n%20zin%20van%20de%20jury.%20De%20winnaars%20zijn%20echt%3A%20een%20chat%2C%20een%20vraag%2C%20een%20gewoonte%20of%20een%20plan%20van%20mij.%20E%C3%A9n%20prijs%20is%20voor%20het%20hardnekkigste%20probleem%2C%20%C3%A9%C3%A9n%20voor%20het%20slechtste%20idee%2C%20%C3%A9%C3%A9n%20voor%20de%20beste%20comeback.%20Sluit%20af%20met%20de%20toespraak%20die%20ik%20zou%20houden%2C%20in%20hoogstens%2060%20woorden.%20Verzin%20geen%20cijfers.)  
-Daarna: [print de oorkonde](https://getramenai.com/chatgpt-to-pdf/)
+Daarna: [print de oorkonde](https://getramenai.com/nl/chatgpt-naar-pdf/)
 
 ## 7. De roast
 
@@ -193,7 +193,7 @@ niets verzonnen.
 ```
 
 Open in: [ChatGPT](https://chatgpt.com/?q=Help%20me%20mijn%20jaaroverzicht%20voor%20het%20werk%20te%20schrijven.%20Noem%20eerst%20waar%20je%20me%20in%202026%20bij%20mijn%20werk%20mee%20hielp%2C%20voor%20zover%20je%20dat%20nog%20weet%3A%20wat%20ik%20afmaakte%2C%20waar%20het%20goed%20voor%20was%20en%20wat%20ik%20leerde.%20Vraag%20me%20daarna%2C%20%C3%A9%C3%A9n%20vraag%20tegelijk%2C%20naar%20de%20namen%20en%20cijfers%20die%20je%20mist.%20Als%20je%20die%20hebt%2C%20schrijf%20dan%20%C3%A9%C3%A9n%20pagina%3A%20een%20korte%20samenvatting%2C%20vijf%20resultaten%20met%20cijfers%2C%20wat%20ik%20beter%20wil%20doen%20en%20mijn%20doelen%20voor%202027.%20Gewone%20woorden%2C%20geen%20opschepperij%2C%20niets%20verzonnen.) · [Claude](https://claude.ai/new?q=Help%20me%20mijn%20jaaroverzicht%20voor%20het%20werk%20te%20schrijven.%20Noem%20eerst%20waar%20je%20me%20in%202026%20bij%20mijn%20werk%20mee%20hielp%2C%20voor%20zover%20je%20dat%20nog%20weet%3A%20wat%20ik%20afmaakte%2C%20waar%20het%20goed%20voor%20was%20en%20wat%20ik%20leerde.%20Vraag%20me%20daarna%2C%20%C3%A9%C3%A9n%20vraag%20tegelijk%2C%20naar%20de%20namen%20en%20cijfers%20die%20je%20mist.%20Als%20je%20die%20hebt%2C%20schrijf%20dan%20%C3%A9%C3%A9n%20pagina%3A%20een%20korte%20samenvatting%2C%20vijf%20resultaten%20met%20cijfers%2C%20wat%20ik%20beter%20wil%20doen%20en%20mijn%20doelen%20voor%202027.%20Gewone%20woorden%2C%20geen%20opschepperij%2C%20niets%20verzonnen.)  
-Daarna: [bewaar het als Word-bestand](https://getramenai.com/chatgpt-to-word/)
+Daarna: [bewaar het als Word-bestand](https://getramenai.com/nl/chatgpt-naar-word/)
 
 ## 10. Jouw 2027
 
@@ -221,14 +221,17 @@ Daarna: [zet het in je agenda](https://getramenai.com/chatgpt-to-calendar/)
 **Wat is de beste prompt voor ChatGPT Wrapped 2026?**  
 Eentje die om verhalen vraagt, niet om totalen. ChatGPT onthoudt thema’s, namen en projecten, maar kan je chats niet tellen. Vraag je hoeveel berichten je schreef, dan verzint het een getal. Daarom vragen de prompts op deze pagina om echte dingen.
 
+**Hoe krijg ik stickers van mijn jaar met ChatGPT?**  
+Vraag erom in de ChatGPT-app op je telefoon: “Maak een stickerpakket van mijn 2026 met jou. Negen stickers, elk voor iets wat we echt hebben gedaan.” Van daaruit [gaat het pakket naar WhatsApp of iMessage](https://help.openai.com/en/articles/6825453-chatgpt-release-notes).
+
 **ChatGPT zegt dat het niets over me weet. Wat nu?**  
 Zet het geheugen aan: Instellingen, Personalisatie, Geheugen. Vraag het daarna in een nieuwe chat, niet in een tijdelijke. ChatGPT [bewaart niet elk detail](https://help.openai.com/en/articles/8590148-memory-in-chatgpt), dus vertel zelf een paar hoogtepunten als de kaarten mager blijven.
 
 **Ik kreeg code, of een bestand dat wrapped.html heet. Hoe open ik dat?**  
 Plak de code in [onze tool (in het Engels)](https://getramenai.com/chatgpt-html-preview/) en de pagina werkt meteen, ook op een telefoon. Of bewaar hem als bestand dat eindigt op .html en open dat met een dubbelklik.
 
-**Welke types waren er in het overzicht van 2025?**  
-Speelse namen voor hoe je het gebruikte, zoals [The Producer, The Navigator en The Tinkerer](https://www.androidauthority.com/chatgpt-year-end-recap-3627364/). De prompt ‘Jouw type’ maakt er een die alleen bij jou past.
+**Werken deze prompts ook in Claude en Gemini?**  
+Ja. Kies bovenaan de pagina je AI. Neem voor de filmposter ChatGPT of Gemini. Claude heeft ook een eigen terugblik op het hele jaar: Settings, dan Wellbeing, dan Reflect, en in het menu bovenaan het afgelopen jaar. In het Engels zijn er pagina’s met prompts voor één AI: [Claude Wrapped](https://getramenai.com/claude-wrapped/), [Gemini Wrapped](https://getramenai.com/gemini-wrapped/) met je mail en je foto’s, en [Copilot Wrapped](https://getramenai.com/copilot-wrapped/) voor je werk.
 
 **Kan ik mijn echte cijfers krijgen?**  
 Ja. [Sleep je export hierheen](https://getramenai.com/chatgpt-wrapped/#exact) (pagina in het Engels), en je browser telt elke vraag die je in 2026 stelde: hoeveel, op hoeveel dagen, op welk uur.

@@ -135,7 +135,7 @@ Then: [put it in your calendar](https://getramenai.com/chatgpt-to-calendar/)
 ## Questions
 
 **Is there an official Claude Wrapped for 2026?**  
-Not under that name. Claude has [Reflect](https://www.anthropic.com/news/reflect-with-claude): your most active day, your peak hour, how many conversations you had and what they were about. It came in July 2026 as a monthly recap, and [its menu](https://support.claude.com/en/articles/15672559-see-your-monthly-recap) also has the past 3 months, 6 months and year. We looked on 24 December 2026.
+Not under that name. Claude has [Reflect](https://www.anthropic.com/news/reflect-with-claude): your most active day, your peak hour, how many conversations you had and what they were about. It came in July 2026 as a monthly recap, and [its menu](https://support.claude.com/en/articles/15672559-see-your-monthly-recap) also has the past 3 months, 6 months and year. We looked on 25 December 2026.
 
 **Why does my year stop in November?**  
 Every range ends with the last full month. In December, the past year runs from December 2025 to November 2026. In January it runs from January to December 2026.

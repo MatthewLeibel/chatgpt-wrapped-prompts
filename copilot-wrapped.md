@@ -127,7 +127,7 @@ Then: [put it in your calendar](https://getramenai.com/chatgpt-to-calendar/)
 ## Questions
 
 **Is there an official Copilot Wrapped for 2026?**  
-We found none from Microsoft; we looked on 24 December 2026. The one that goes round is [a prompt by Copilot Tips](https://www.copilottips.com/blog/2026-work-wrapped). It builds 15 animated slides in Copilot’s Cowork or Code, if you have them. The prompts here are shorter and need only the chat.
+We found none from Microsoft; we looked on 25 December 2026. The one that goes round is [a prompt by Copilot Tips](https://www.copilottips.com/blog/2026-work-wrapped). It builds 15 animated slides in Copilot’s Cowork or Code, if you have them. The prompts here are shorter and need only the chat.
 
 **Does it work with the free Copilot at home?**  
 That one doesn’t know your mail and meetings from work. Take [the ten prompts for every AI](https://getramenai.com/chatgpt-wrapped-prompt/): they ask for what it remembers from your chats.

@@ -6,7 +6,7 @@
 
 A retrospectiva do seu ano, feita pela IA que conhece você. Dez prompts para **ChatGPT, Claude e Gemini**: copie um, ou clique e o texto já está na caixa.
 
-**Existe uma retrospectiva oficial do ChatGPT em 2026?** Até agora, não. As [notas de versão da OpenAI](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) não citam nenhuma; olhamos em 24 de dezembro de 2026. A última saiu em 22 de dezembro de 2025 e se chamava Your Year with ChatGPT.
+**Existe uma retrospectiva oficial do ChatGPT em 2026?** A OpenAI não anunciou nenhuma. Lemos [as notas de versão dela](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) pela última vez em 25 de dezembro de 2026, e a retrospectiva mais nova ali é a de 2025, Your Year with ChatGPT. Mas pode ser que o ChatGPT ofereça uma mesmo assim. Desde mais ou menos 22 de dezembro, algumas pessoas veem uma sugestão ao começar um chat novo. Em espanhol ela diz “Cuéntame sobre mi historial 2026 en ChatGPT”, me conte sobre o meu histórico de 2026 no ChatGPT. Vêm sete facetas suas, prêmios, uma previsão para 2027 e figurinhas, segundo [El Universal](https://www.eluniversal.com.mx/techbit/como-obtener-mi-wrapped-de-chatgpt/) e [Uno TV](https://www.unotv.com/ciencia-y-tecnologia/chatgpt-se-une-a-la-tendencia-y-saca-su-wrapped-ve-como-obtenerlo-paso-a-paso/), do México. Se não aparecer para você, copie um prompt desta página.
 
 | | Prompt | O que você recebe | Abrir no |
 |---|---|---|---|
@@ -46,7 +46,7 @@ chats. Se não souber algo, deixe esse cartão de fora.
 ```
 
 Abrir no: [ChatGPT](https://chatgpt.com/?q=Relembre%20o%20meu%202026%20com%20voc%C3%AA.%20Use%20tudo%20o%20que%20voc%C3%AA%20lembra%20de%20mim%20e%20todos%20os%20chats%20que%20ainda%20consegue%20ver.%20Escreva%20o%20meu%20ChatGPT%20Wrapped%20em%20oito%20cart%C3%B5es%20curtos%2C%20cada%20um%20com%20um%20t%C3%ADtulo%20e%20no%20m%C3%A1ximo%2025%20palavras%3A%0A%0A1.%20O%20t%C3%ADtulo%20do%20meu%20ano%0A2.%20As%20cinco%20coisas%20sobre%20as%20quais%20mais%20perguntei%2C%20em%20ordem%0A3.%20A%20pergunta%20ou%20o%20projeto%20a%20que%20sempre%20voltei%0A4.%20Algo%20em%20que%20melhorei%0A5.%20A%20coisa%20mais%20estranha%20que%20perguntei%0A6.%20Como%20eu%20falo%20com%20voc%C3%AA%2C%20com%20sinceridade%0A7.%20O%20meu%20ano%20em%20tr%C3%AAs%20palavras%0A8.%20Algo%20para%20eu%20experimentar%20em%202027%0A%0AUse%20detalhes%20reais%20dos%20nossos%20chats.%20N%C3%A3o%20invente%20n%C3%BAmeros%2C%20voc%C3%AA%20n%C3%A3o%20consegue%20contar%20os%20nossos%20chats.%20Se%20n%C3%A3o%20souber%20algo%2C%20deixe%20esse%20cart%C3%A3o%20de%20fora.) · [Claude](https://claude.ai/new?q=Relembre%20o%20meu%202026%20com%20voc%C3%AA.%20Use%20tudo%20o%20que%20voc%C3%AA%20lembra%20de%20mim%20e%20todos%20os%20chats%20que%20ainda%20consegue%20ver.%20Escreva%20o%20meu%20ChatGPT%20Wrapped%20em%20oito%20cart%C3%B5es%20curtos%2C%20cada%20um%20com%20um%20t%C3%ADtulo%20e%20no%20m%C3%A1ximo%2025%20palavras%3A%0A%0A1.%20O%20t%C3%ADtulo%20do%20meu%20ano%0A2.%20As%20cinco%20coisas%20sobre%20as%20quais%20mais%20perguntei%2C%20em%20ordem%0A3.%20A%20pergunta%20ou%20o%20projeto%20a%20que%20sempre%20voltei%0A4.%20Algo%20em%20que%20melhorei%0A5.%20A%20coisa%20mais%20estranha%20que%20perguntei%0A6.%20Como%20eu%20falo%20com%20voc%C3%AA%2C%20com%20sinceridade%0A7.%20O%20meu%20ano%20em%20tr%C3%AAs%20palavras%0A8.%20Algo%20para%20eu%20experimentar%20em%202027%0A%0AUse%20detalhes%20reais%20dos%20nossos%20chats.%20N%C3%A3o%20invente%20n%C3%BAmeros%2C%20voc%C3%AA%20n%C3%A3o%20consegue%20contar%20os%20nossos%20chats.%20Se%20n%C3%A3o%20souber%20algo%2C%20deixe%20esse%20cart%C3%A3o%20de%20fora.)  
-Depois: [salve os cartões em PDF](https://getramenai.com/chatgpt-to-pdf/)
+Depois: [salve os cartões em PDF](https://getramenai.com/pt/chatgpt-para-pdf/)
 
 ## 2. O pôster
 
@@ -148,7 +148,7 @@ máximo 60 palavras. Não invente números.
 ```
 
 Abrir no: [ChatGPT](https://chatgpt.com/?q=Fa%C3%A7a%20uma%20cerim%C3%B4nia%20de%20premia%C3%A7%C3%A3o%20para%20o%20meu%202026%20com%20voc%C3%AA.%20Use%20tudo%20o%20que%20voc%C3%AA%20lembra%20de%20mim%20e%20todos%20os%20chats%20que%20ainda%20consegue%20ver.%20Entregue%20oito%20pr%C3%AAmios.%20Cada%20um%20tem%20um%20nome%20inventado%20por%20voc%C3%AA%2C%20um%20vencedor%20e%20uma%20frase%20do%20j%C3%BAri.%20Os%20vencedores%20s%C3%A3o%20reais%3A%20um%20chat%2C%20uma%20pergunta%2C%20um%20h%C3%A1bito%20ou%20um%20plano%20meu.%20Um%20pr%C3%AAmio%20%C3%A9%20para%20o%20problema%20mais%20teimoso%2C%20um%20para%20a%20pior%20ideia%2C%20um%20para%20a%20melhor%20volta%20por%20cima.%20Termine%20com%20o%20discurso%20que%20eu%20faria%2C%20com%20no%20m%C3%A1ximo%2060%20palavras.%20N%C3%A3o%20invente%20n%C3%BAmeros.) · [Claude](https://claude.ai/new?q=Fa%C3%A7a%20uma%20cerim%C3%B4nia%20de%20premia%C3%A7%C3%A3o%20para%20o%20meu%202026%20com%20voc%C3%AA.%20Use%20tudo%20o%20que%20voc%C3%AA%20lembra%20de%20mim%20e%20todos%20os%20chats%20que%20ainda%20consegue%20ver.%20Entregue%20oito%20pr%C3%AAmios.%20Cada%20um%20tem%20um%20nome%20inventado%20por%20voc%C3%AA%2C%20um%20vencedor%20e%20uma%20frase%20do%20j%C3%BAri.%20Os%20vencedores%20s%C3%A3o%20reais%3A%20um%20chat%2C%20uma%20pergunta%2C%20um%20h%C3%A1bito%20ou%20um%20plano%20meu.%20Um%20pr%C3%AAmio%20%C3%A9%20para%20o%20problema%20mais%20teimoso%2C%20um%20para%20a%20pior%20ideia%2C%20um%20para%20a%20melhor%20volta%20por%20cima.%20Termine%20com%20o%20discurso%20que%20eu%20faria%2C%20com%20no%20m%C3%A1ximo%2060%20palavras.%20N%C3%A3o%20invente%20n%C3%BAmeros.)  
-Depois: [imprima o certificado](https://getramenai.com/chatgpt-to-pdf/)
+Depois: [imprima o certificado](https://getramenai.com/pt/chatgpt-para-pdf/)
 
 ## 7. O roast
 
@@ -193,7 +193,7 @@ fazer melhor e as minhas metas para 2027. Palavras simples, sem exagero, nada in
 ```
 
 Abrir no: [ChatGPT](https://chatgpt.com/?q=Me%20ajude%20a%20escrever%20a%20minha%20retrospectiva%20do%20ano%20para%20o%20trabalho.%20Primeiro%2C%20liste%20aquilo%20em%20que%20voc%C3%AA%20lembra%20de%20ter%20me%20ajudado%20no%20trabalho%20em%202026%3A%20o%20que%20terminei%2C%20para%20que%20serviu%20e%20o%20que%20aprendi.%20Depois%20me%20pergunte%2C%20uma%20pergunta%20por%20vez%2C%20os%20nomes%20e%20n%C3%BAmeros%20que%20faltam.%20Quando%20tiver%20tudo%2C%20escreva%20uma%20p%C3%A1gina%3A%20um%20resumo%20curto%2C%20cinco%20resultados%20com%20n%C3%BAmeros%2C%20o%20que%20quero%20fazer%20melhor%20e%20as%20minhas%20metas%20para%202027.%20Palavras%20simples%2C%20sem%20exagero%2C%20nada%20inventado.) · [Claude](https://claude.ai/new?q=Me%20ajude%20a%20escrever%20a%20minha%20retrospectiva%20do%20ano%20para%20o%20trabalho.%20Primeiro%2C%20liste%20aquilo%20em%20que%20voc%C3%AA%20lembra%20de%20ter%20me%20ajudado%20no%20trabalho%20em%202026%3A%20o%20que%20terminei%2C%20para%20que%20serviu%20e%20o%20que%20aprendi.%20Depois%20me%20pergunte%2C%20uma%20pergunta%20por%20vez%2C%20os%20nomes%20e%20n%C3%BAmeros%20que%20faltam.%20Quando%20tiver%20tudo%2C%20escreva%20uma%20p%C3%A1gina%3A%20um%20resumo%20curto%2C%20cinco%20resultados%20com%20n%C3%BAmeros%2C%20o%20que%20quero%20fazer%20melhor%20e%20as%20minhas%20metas%20para%202027.%20Palavras%20simples%2C%20sem%20exagero%2C%20nada%20inventado.)  
-Depois: [salve como arquivo do Word](https://getramenai.com/chatgpt-to-word/)
+Depois: [salve como arquivo do Word](https://getramenai.com/pt/chatgpt-para-word/)
 
 ## 10. O seu 2027
 
@@ -221,14 +221,17 @@ Depois: [coloque na sua agenda](https://getramenai.com/chatgpt-to-calendar/)
 **Qual é o melhor prompt para a retrospectiva do ChatGPT 2026?**  
 Um que peça histórias, não totais. O ChatGPT lembra temas, nomes e projetos, mas não consegue contar os seus chats. Pergunte quantas mensagens você escreveu, e ele inventa um número. Por isso os prompts desta página pedem coisas reais.
 
+**Como consigo figurinhas do meu ano com o ChatGPT?**  
+Peça no app do ChatGPT no celular: “Faça um pacote de figurinhas do meu 2026 com você. Nove figurinhas, cada uma de algo que a gente fez de verdade.” De lá, [o pacote vai para o WhatsApp ou o iMessage](https://help.openai.com/en/articles/6825453-chatgpt-release-notes).
+
 **O ChatGPT diz que não sabe nada sobre mim. E agora?**  
 Ative a memória: Configurações, Personalização, Memória. Depois pergunte em um chat novo, não em um temporário. O ChatGPT [não guarda todos os detalhes](https://help.openai.com/en/articles/8590148-memory-in-chatgpt); se os cartões ficarem fracos, conte a ele alguns momentos do ano.
 
 **Recebi código, ou um arquivo chamado wrapped.html. Como eu abro?**  
 Cole o código na [nossa ferramenta (em inglês)](https://getramenai.com/chatgpt-html-preview/) e a página roda na hora, também no celular. Ou salve como um arquivo que termine em .html e abra com dois cliques.
 
-**Quais eram os tipos na retrospectiva de 2025?**  
-Nomes divertidos para o seu jeito de usar, como [The Producer, The Navigator e The Tinkerer](https://www.androidauthority.com/chatgpt-year-end-recap-3627364/). O prompt “O seu tipo” cria um que só combina com você.
+**Estes prompts funcionam no Claude e no Gemini?**  
+Sim. Escolha a sua IA no alto da página. Para o pôster de cinema, use o ChatGPT ou o Gemini. O Claude também tem uma retrospectiva própria do ano inteiro: Configurações, depois Bem-estar, depois Refletir, e no menu de cima o último ano. Em inglês há páginas com prompts para uma IA só: [Claude Wrapped](https://getramenai.com/claude-wrapped/), [Gemini Wrapped](https://getramenai.com/gemini-wrapped/) com o seu e-mail e as suas fotos, e [Copilot Wrapped](https://getramenai.com/copilot-wrapped/) para o trabalho.
 
 **Dá para ver os meus números de verdade?**  
 Sim. [Solte a sua exportação aqui](https://getramenai.com/pt/retrospectiva-chatgpt/#exact), e o seu navegador conta cada pergunta que você fez em 2026: quantas, em quantos dias, a que horas.
